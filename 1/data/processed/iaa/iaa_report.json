@@ -1,0 +1,210 @@
+{
+  "second_annotator": "Marina Ashraf",
+  "source_file": "1/data/processed/iaa/iaa_blind_sample_15rows-1.xlsx",
+  "inter_annotator_strict_n10_excl_marina": {
+    "n_sentences_sentiment": 10,
+    "n_tokens_lid": 60,
+    "sentiment_exact_agreement": 0.9,
+    "sentiment_cohen_kappa": 0.8485,
+    "sentiment_confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "sentiment_disagreements": [
+      {
+        "id": 71,
+        "text": "ana mesh 3arfa a5od decision",
+        "orig": "Neutral",
+        "marina": "Negative"
+      }
+    ],
+    "lid_token_exact_agreement": 1.0,
+    "lid_token_cohen_kappa": 1.0,
+    "lid_confusion_matrix": {
+      "labels": [
+        "AR",
+        "EN",
+        "OTHER"
+      ],
+      "matrix": [
+        [
+          47,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "details": []
+  },
+  "intra_annotator_self_consistency_n5_marina": {
+    "n_sentences_sentiment": 5,
+    "n_tokens_lid": 34,
+    "sentiment_exact_agreement": 1.0,
+    "sentiment_cohen_kappa": 1.0,
+    "sentiment_confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "sentiment_disagreements": [],
+    "lid_token_exact_agreement": 0.9412,
+    "lid_token_cohen_kappa": 0.8373,
+    "lid_confusion_matrix": {
+      "labels": [
+        "AR",
+        "EN",
+        "OTHER"
+      ],
+      "matrix": [
+        [
+          25,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "details": [
+      {
+        "id": 79,
+        "issue": "tag diff tok[2]='ready': orig=EN vs marina=AR"
+      },
+      {
+        "id": 79,
+        "issue": "tag diff tok[3]='for': orig=EN vs marina=AR"
+      }
+    ]
+  },
+  "all_15_rows_combined": {
+    "n_sentences_sentiment": 15,
+    "n_tokens_lid": 94,
+    "sentiment_exact_agreement": 0.9333,
+    "sentiment_cohen_kappa": 0.9,
+    "sentiment_confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "sentiment_disagreements": [
+      {
+        "id": 71,
+        "text": "ana mesh 3arfa a5od decision",
+        "orig": "Neutral",
+        "marina": "Negative"
+      }
+    ],
+    "lid_token_exact_agreement": 0.9787,
+    "lid_token_cohen_kappa": 0.9408,
+    "lid_confusion_matrix": {
+      "labels": [
+        "AR",
+        "EN",
+        "OTHER"
+      ],
+      "matrix": [
+        [
+          72,
+          0,
+          0
+        ],
+        [
+          2,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "details": [
+      {
+        "id": 79,
+        "issue": "tag diff tok[2]='ready': orig=EN vs marina=AR"
+      },
+      {
+        "id": 79,
+        "issue": "tag diff tok[3]='for': orig=EN vs marina=AR"
+      }
+    ]
+  }
+}

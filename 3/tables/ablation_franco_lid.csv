@@ -1,0 +1,5 @@
+trained_on,evaluated_on,silver_test_macroF1,gold_team_macroF1,gold_team_CI95,gold_F1_AR,franco_recall,n_franco_tokens
+raw,raw,0.9989,0.5823,"(0.496, 0.662)",0.6175,0.0,245
+raw,norm,0.999,0.889,"(0.805, 0.955)",0.9922,0.9918,245
+norm,raw,0.9994,0.5708,"(0.486, 0.647)",0.6175,0.0,245
+norm,norm,0.9998,0.889,"(0.805, 0.955)",0.9922,0.9918,245

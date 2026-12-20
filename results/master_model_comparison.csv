@@ -1,0 +1,10 @@
+Person,Model,Hardware,Num_Encoders,Params,LID_Silver_mF1,LID_Silver_Acc,LID_Gold99_mF1,LID_Gold20_2cls_mF1,LID_Franco_Recall,Sent_ASTD_mF1,Sent_Gold99_mF1,Notes
+Person 2,"Model 1: Scratch Transformer (Raw, no CharCNN)",CPU,1,~2.6M (word-level),0.9466,0.9613,0.6981,0.7335,,,,No nn.Transformer / nn.MultiheadAttention; switch-boundary F1=0.8806 (silver)
+Person 3,Model 2: XLM-R Separate (Raw),Colab T4 GPU,2,~556M (2×278M),0.9989,0.9995,0.5823,0.9238,0.0,0.6715,0.4693,Zero-shot Hi-En Macro-F1 = 0.5980; 3-cls Gold20 = 0.6158 (0 OTHER tokens)
+Person 3,Model 2: XLM-R Separate (Franco-Norm),Colab T4 GPU,2,~556M (2×278M),0.9998,0.9998,0.889,0.9435,0.9918,0.6773,0.5627,Best overall across both tasks; zero-shot Hi-En = 0.6201
+Person 3,Model 2: XLM-R + Char-CNN (Raw),Colab T4 GPU,2,~556M+,0.9997,0.9998,0.6381,0.9499,0.069,0.6274,0.4179,Best zero-shot Hi-En = 0.6596 & Gold20 = 0.9499; hurt sentiment
+Person 3,"Model 2: XLM-R Sentiment (full 3-class, weighted)",Colab T4 GPU,1,~278M (Sent only),,,,,,0.5912,0.7213,Eval on normalized input; full ASTD Objective->Neutral (3x Neutral data)
+Person 4,Model 3: Multitask Shared BiGRU+Char (Raw),CPU,1,"2,109,071",0.9884,0.993,0.5912,0.9157,0.0,0.4063,0.1798,Local CPU fallback backbone; raw ablation
+Person 4,Model 3: Multitask Shared BiGRU+Char (Franco-Norm),CPU,1,"2,109,071",0.9887,0.9931,0.8517,0.9406,0.9918,0.3783,0.3695,Switch-boundary acc=1.0000 on Gold99; HF XLM-R mode ready for Colab T4
+Person 4,"Model 3: Multitask Shared BiGRU (No CharCNN, Norm)",CPU,1,"2,059,975",0.9401,0.9591,0.6593,0.6624,0.9184,0.4199,0.4325,CharCNN ablation: dropping chars cuts Gold99 LID by -19.2% & Gold20 by -27.8%
+Person 4,Model 3 Baseline: Separate BiGRU+Char (Franco-Norm),CPU,2,"4,218,142",0.9907,0.9939,0.8644,0.9434,0.9918,0.4277,0.4919,Same-backbone baseline; reveals negative transfer on Sentiment in small MTL

@@ -1,0 +1,13 @@
+{
+  "3class": {
+    "Negative": 0,
+    "Neutral": 1,
+    "Positive": 2
+  },
+  "4class": {
+    "Neutral": 0,
+    "Objective": 1,
+    "Positive": 2,
+    "Negative": 3
+  }
+}

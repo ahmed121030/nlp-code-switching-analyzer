@@ -1,0 +1,15 @@
+﻿id,annotator,source_file,issues
+51,Fatimah Ahmed,pdf_manual_transcription_b910a953,Tag alignment FIXED: Removed 1 extra AR tag (8 words vs 9 tags)
+66,Fatimah Ahmed,pdf_manual_transcription_b910a953,Tag alignment FIXED: Added 1 missing AR tag (5 words vs 4 tags)
+67,Fatimah Ahmed,pdf_manual_transcription_b910a953,Tag alignment FIXED: Removed 1 extra AR tag (7 words vs 8 tags)
+68,Fatimah Ahmed,pdf_manual_transcription_b910a953,Script_Type corrected by tags: 'Mixed (Franco+EN)' -> 'Mixed (AR+EN+Franco)'
+69,Fatimah Ahmed,pdf_manual_transcription_b910a953,Tag alignment FIXED: Removed 1 extra AR tag (7 words vs 8 tags)
+70,Fatimah Ahmed,pdf_manual_transcription_b910a953,Tag alignment FIXED: Removed 1 extra AR tag (4 words vs 5 tags)
+71,Fatimah Ahmed,pdf_manual_transcription_b910a953,Tag alignment FIXED: Removed 1 extra AR tag (5 words vs 6 tags)
+74,Fatimah Ahmed,pdf_manual_transcription_b910a953,"Tag alignment FIXED: Fixed swapped tag for 'why' (AR -> EN, aligned 6:6)"
+75,Fatimah Ahmed,pdf_manual_transcription_b910a953,Tag alignment FIXED: Removed 1 extra AR tag (7 words vs 8 tags)
+78,Marina Ashraf,takeout_xlsx_20261210,Stripped whitespace from Annotator ('        Marina Ashraf' -> 'Marina Ashraf')
+80,Marina Ashraf,takeout_xlsx_20261210,Formatting fix Script_Type: 'Mixed(AR+Franco)' -> 'Mixed (AR+Franco)'
+87,Marina Ashraf,takeout_xlsx_20261210,Tag alignment FIXED: Merged split '?' into 'emta?' tag (9 words vs 10 tags)
+96,Marina Ashraf,takeout_xlsx_20261210,EXACT DUPLICATE of ID 51 (dropped from gold test)
+100,Marina Ashraf,takeout_xlsx_20261210,Tag alignment FIXED: Added missing OTHER tag for standalone '؟' (6 words vs 5 tags) | Script_Type corrected by tags: 'Mixed (AR+Franco)' -> 'Mixed (AR+EN+Franco)'

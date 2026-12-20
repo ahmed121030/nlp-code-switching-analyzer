@@ -1,0 +1,100 @@
+﻿id,text,text_normalized,label_name,label,script_type,n_switches,cmi
+1,el movie كانت gamda gedan,ال movie كانت جامدة جدا,Positive,2,Mixed (AR+EN+Franco),2,20.0
+2,مش قادر اصدق الـ update الجديد ده trash,مش قادر اصدق الـ update الجديد ده trash,Negative,0,Mixed (AR+EN),3,25.0
+3,الفيلم ده overhyped اوي وممل بصراحة,الفيلم ده overhyped اوي وممل بصراحة,Negative,0,Mixed (AR+EN),2,16.67
+4,3ayez a3raf el price kam لو سمحت,عايز أعرف ال price كام لو سمحت,Neutral,1,Mixed (AR+EN+Franco),2,14.29
+5,ya gma3a el game de amazing bgd 🔥,يا جماعة ال game دي amazing بجد 🔥,Positive,2,Mixed (Franco+EN),4,28.57
+6,الشحن اتأخر 5 ايام و الـ support مش بيرد,الشحن اتأخر 5 ايام و الـ support مش بيرد,Negative,0,Mixed (AR+EN),2,12.5
+7,الدحيح is literally amazing,الدحيح is literally amazing,Positive,2,Mixed (AR+EN),0,0.0
+8,دة تقريبا احسن كورس flutter,دة تقريبا احسن كورس flutter,Positive,2,Mixed (AR+EN),1,20.0
+9,Youre begad tayebeen gedan,Youre بجد طيبين جدا,Positive,2,Mixed (Franco+EN),1,25.0
+10,Shokran for your words of advice,شكرا for your words of advice,Positive,2,Mixed (Franco+EN),1,16.67
+11,This is to7fa U make me laugh,This is تحفة U make me laugh,Positive,2,Mixed (Franco+EN),2,14.29
+12,كورس cs50p بتاع edx هيكون كويس جدا,كورس cs50p بتاع edx هيكون كويس جدا,Positive,2,Mixed (AR+EN),0,0.0
+13,tagroba msh lazeza awy w l batats msh crunchy,تجربة مش لذيذة أوي و ال بطاطس مش crunchy,Negative,0,Mixed (Franco+EN),1,11.11
+14,Ahh bgd el mwdo3 irritating f3ln,آه بجد ال موضوع irritating فعلا,Negative,0,Mixed (Franco+EN),2,16.67
+15,please tell me dh mesh bgd,please tell me ده مش بجد,Negative,0,Mixed (Franco+EN),1,50.0
+16,الحريفة Overrated ناقش بإحترام it's just a movie,الحريفة Overrated ناقش بإحترام it's just a movie,Negative,0,Mixed (AR+EN),2,28.57
+17,Watchdogs 2 متتلعبش اكتر من ٤ ساعات بحد اقصى,Watchdogs 2 متتلعبش اكتر من ٤ ساعات بحد اقصى,Negative,0,Mixed (AR+EN),0,0.0
+18,Bsraha aywa mkountsh 3rfa en f nas ghareeba kda,بصراحة أيوة مكنتش عرفا إن في ناس غريبة كده,Negative,0,Franco Only,0,0.0
+19,fa kont 3ayez as2al 3al budget,ف كنت عايز أسأل على ال budget,Neutral,1,Mixed (Franco+EN),1,16.67
+20,sharekat kteer awy ba2et te/integrate el ai fel business,شركات كتير أوي بقت te/integrate ال ai في ال business,Neutral,1,Mixed (Franco+EN),5,33.33
+21,ايه اكبر مشكلة بتواجهك ك laptop جيمر؟,ايه اكبر مشكلة بتواجهك ك laptop جيمر؟,Neutral,1,Mixed (AR+EN),2,14.29
+22,من دول اعتقد days gone او L.A Noire,من دول اعتقد days gone او L.A Noire,Neutral,1,Mixed (AR+EN),0,0.0
+23,أعمل إيه علشان إشتغل backend,أعمل إيه علشان إشتغل backend,Neutral,1,Mixed (AR+EN),1,20.0
+24,النقطة المهمة هنا ان الفيلم مش overrated هو overhyped,النقطة المهمة هنا ان الفيلم مش overrated هو overhyped,Neutral,1,Mixed (AR+EN),3,22.22
+25,هل كورس Route في ال Flutter كويس,هل كورس Route في ال Flutter كويس,Neutral,1,Mixed (AR+EN),2,16.67
+26,el service هنا momtaz bgd,ال service هنا ممتاز بجد,Positive,2,Mixed (AR+EN+Franco),2,20.0
+27,الاكل كان fresh و طعمه تحفة,الاكل كان fresh و طعمه تحفة,Positive,2,Mixed (AR+EN),2,16.67
+28,el app bey crash kol shwaya,ال app بي crash كل شوية,Negative,0,Mixed (Franco+EN),4,33.33
+29,ممكن اعرف ميعاد الـ delivery امتى؟,ممكن اعرف ميعاد الـ delivery امتى؟,Neutral,1,Mixed (AR+EN),2,16.67
+30,el camera بتاعت el phone de perfect 😍,ال camera بتاعت ال phone دي perfect 😍,Positive,2,Mixed (AR+EN+Franco),5,42.86
+31,النت بطئ جدا و الـ customer service مش بيساعد,النت بطئ جدا و الـ customer service مش بيساعد,Negative,0,Mixed (AR+EN),2,22.22
+32,hwa el course online wala offline?,هو ال course online ولا offline?,Neutral,1,Mixed (Franco+EN),3,50.0
+33,انا مبسوط اوي بالـ offer الجديد,انا مبسوط اوي بالـ offer الجديد,Positive,2,Mixed (AR+EN),2,16.67
+34,el battery bt5las bsor3a awy 😡,ال battery بتخلص بسرعة أوي 😡,Negative,0,Mixed (Franco+EN),2,20.0
+35,3ayza a7gez ticket le yom el 5amees,عايزة أحجز ticket ل يوم ال خميس,Neutral,1,Mixed (Franco+EN),2,14.29
+36,الـ design شيك جدا و الـ quality عالية,الـ design شيك جدا و الـ quality عالية,Positive,2,Mixed (AR+EN),4,25.0
+37,el match embare7 kan boring gedan,ال match امبارح كان boring جدا,Negative,0,Mixed (Franco+EN),4,33.33
+38,هو الـ store بيقفل الساعة 11 ؟,هو الـ store بيقفل الساعة 11 ؟,Neutral,1,Mixed (AR+EN),2,20.0
+39,best series shoftaha el sana de ❤️,best series شفتها ال سنة دي ❤️,Positive,2,Mixed (Franco+EN),1,33.33
+40,الـ order وصل ناقص و محدش بيرد عليا,الـ order وصل ناقص و محدش بيرد عليا,Negative,0,Mixed (AR+EN),2,12.5
+41,momken teb3atly el location?,ممكن تبعتلي ال location?,Neutral,1,Mixed (Franco+EN),1,25.0
+42,الـ team عمل شغل هايل في الـ project 👏,الـ team عمل شغل هايل في الـ project 👏,Positive,2,Mixed (AR+EN),3,25.0
+43,el password msh sha8al w ana zhe2t,ال password مش شغال و أنا زهقت,Negative,0,Mixed (Franco+EN),2,14.29
+44,الخدمة كانت ممتازة جدا,الخدمة كانت ممتازة جدا,Positive,2,Arabic Only,0,0.0
+45,el akl kan gamed awy,ال أكل كان جامد أوي,Positive,2,Franco Only,0,0.0
+46,el size el available eh لو سمحتي؟,ال size ال available إيه لو سمحتي؟,Neutral,1,Mixed (AR+EN+Franco),4,28.57
+47,el refund lesa mawaslsh men 2 weeks 😤,ال refund لسه موصلش من 2 weeks 😤,Negative,0,Mixed (Franco+EN),3,33.33
+48,شكرا على الـ support السريع 🙏,شكرا على الـ support السريع 🙏,Positive,2,Mixed (AR+EN),2,20.0
+49,el net wa7esh gedan el naharda,ال net وحش جدا ال النهاردة,Negative,0,Franco Only,0,0.0
+50,السعر over جدا و الخامة وحشة,السعر over جدا و الخامة وحشة,Negative,0,Mixed (AR+EN),2,16.67
+51,ana ta3ban nafseyan w mesh 3ayez akalem 7ad,أنا تعبان نفسيا و مش عايز أكلم حد,Negative,0,Franco Only,0,0.0
+52,el concert kan amazing bgd,ال concert كان amazing بجد,Positive,2,Mixed (Franco+EN),4,40.0
+53,انا مش مصدقة ان el result طلعت كده,انا مش مصدقة ان ال result طلعت كده,Positive,2,Mixed (AR+EN+Franco),2,12.5
+54,kont mestanya el episode دي mn zaman,كنت مستنية ال episode دي من زمان,Neutral,1,Mixed (AR+EN+Franco),2,14.29
+55,النهاردة كان يوم طويل جدا,النهاردة كان يوم طويل جدا,Neutral,1,Arabic Only,0,0.0
+56,I really enjoyed el day النهاردة,I really enjoyed ال day النهاردة,Positive,2,Mixed (AR+EN+Franco),3,33.33
+57,el lecture kan boring awy,ال lecture كان boring أوي,Negative,0,Mixed (Franco+EN),4,40.0
+58,مش عارفة ليه the weather is so weird,مش عارفة ليه the weather is so weird,Neutral,1,Mixed (AR+EN),1,37.5
+59,ana 3ayza aroo7 el beach bokra,أنا عايزة أروح ال beach بكرة,Neutral,1,Mixed (Franco+EN),2,16.67
+60,This place is beautiful بجد,This place is beautiful بجد,Positive,2,Mixed (AR+EN),1,20.0
+61,el project محتاج شغل kteer,ال project محتاج شغل كتير,Neutral,1,Mixed (AR+EN+Franco),2,20.0
+62,كان نفسي احضر بس I was busy,كان نفسي احضر بس I was busy,Neutral,1,Mixed (AR+EN),1,42.86
+63,ana mesh fahma el question خالص,أنا مش فاهمة ال question خالص,Negative,0,Mixed (AR+EN+Franco),2,16.67
+64,The food was delicious جدا,The food was delicious جدا,Positive,2,Mixed (AR+EN),1,20.0
+65,el result mesh zay ma kont expected,ال result مش زي ما كنت expected,Negative,0,Mixed (Franco+EN),3,28.57
+66,مبسوطة جداً بالنتيجة الحمد لله,مبسوطة جداً بالنتيجة الحمد لله,Positive,2,Arabic Only,0,0.0
+67,ana kont mestanya el result mn zaman,أنا كنت مستنية ال result من زمان,Neutral,1,Mixed (Franco+EN),2,14.29
+68,el weather النهاردة kan beautiful,ال weather النهاردة كان beautiful,Positive,2,Mixed (AR+EN+Franco),3,40.0
+69,I can't believe اننا خلصنا el project,I can't believe اننا خلصنا ال project,Positive,2,Mixed (AR+EN+Franco),2,42.86
+70,الامتحان كان difficult awy,الامتحان كان difficult أوي,Negative,0,Mixed (AR+EN+Franco),2,25.0
+71,ana mesh 3arfa a5od decision,أنا مش عارفة أخد decision,Neutral,1,Mixed (Franco+EN),1,20.0
+72,The movie كان boring بصراحة,The movie كان boring بصراحة,Negative,0,Mixed (AR+EN),3,40.0
+73,el food kan tasty gedan,ال food كان tasty جدا,Positive,2,Mixed (Franco+EN),4,40.0
+74,مش عارفة why everyone is angry,مش عارفة why everyone is angry,Neutral,1,Mixed (AR+EN),1,33.33
+75,ana far7ana en el interview 3ada كويس,أنا فرحانة إن ال interview عدت كويس,Positive,2,Mixed (AR+EN+Franco),2,14.29
+76,begad gmila w tohfa awy,بجد جميلة و tohfa أوي,Positive,2,Franco Only,0,0.0
+77,La la la I need to study more for part 2 ba2a,لا لا لا I need to study more for part 2 بقى,Neutral,1,Mixed (Franco+EN),2,36.36
+78,happy birthday ya gamela,happy birthday يا جميلة,Positive,2,Mixed (Franco+EN),1,50.0
+79,ana msh ready for exams,أنا مش ready for exams,Negative,0,Mixed (Franco+EN),1,40.0
+80,تمام haneshof el 7ewar da,تمام هنشوف ال حوار ده,Neutral,1,Mixed (AR+Franco),0,0.0
+81,5alas begad ana ta3bt,خلاص بجد أنا تعبت,Negative,0,Franco Only,0,0.0
+82,7abbeen ne3mel el presentation 3an eh,حابين نعمل ال presentation عن إيه,Neutral,1,Mixed (Franco+EN),2,16.67
+83,This is not good for me انا msh mowafe2a,This is not good for me انا مش موافقة,Negative,0,Mixed (AR+EN+Franco),1,33.33
+84,أنا مش فاهمة what is going on دلوقتي,أنا مش فاهمة what is going on دلوقتي,Negative,0,Mixed (AR+EN),2,50.0
+85,مش عارفة leh el meeting اتلغت suddenly,مش عارفة ليه ال meeting اتلغت suddenly,Negative,0,Mixed (AR+EN+Franco),3,28.57
+86,I think اننا لازم نراجع el report 3ashan ال deadline قرب,I think اننا لازم نراجع ال report عشان ال deadline قرب,Neutral,1,Mixed (AR+EN+Franco),5,36.36
+87,يا شباب pay attention please hanebda2 el project emta?,يا شباب pay attention please هنبدأ ال project إمتى?,Neutral,1,Mixed (AR+EN+Franco),4,44.44
+88,مفيش مشكلة take your time,مفيش مشكلة take your time,Neutral,1,Mixed (AR+EN),1,40.0
+89,طيب ya shabab ana out,طيب يا شباب أنا out,Neutral,1,Mixed (AR+EN+Franco),1,20.0
+90,الحمدلله up to level four a5eran,الحمدلله up to level four أخيرا,Positive,2,Mixed (AR+EN+Franco),2,33.33
+91,el shabaka w7sha awi el naharda besabab el gaw,ال شبكة وحشة أوي ال النهاردة بسبب ال جو,Negative,0,Franco Only,0,0.0
+92,hanrou7 el gam3a bokra ?,هنروح ال جامعة بكرة ?,Neutral,1,Franco Only,0,0.0
+93,هلبس ال dress da fel far7 bokra,هلبس ال dress ده في ال فرح بكرة,Neutral,1,Mixed (AR+EN+Franco),2,14.29
+94,ba2aly yomein mesh 3aref anam so tired,بقالي يومين مش عارف أنام so tired,Negative,0,Mixed (Franco+EN),1,28.57
+95,الشغل ضغط عليا أوي وحاسس إني burnout,الشغل ضغط عليا أوي وحاسس إني burnout,Negative,0,Mixed (AR+EN),1,14.29
+97,el exam kan sahl w ana mabsoot,ال exam كان سهل و أنا مبسوط,Positive,2,Mixed (Franco+EN),2,14.29
+98,الدكتور أجل الامتحان أسبوع,الدكتور أجل الامتحان أسبوع,Neutral,1,Arabic Only,0,0.0
+99,ya shabab 7ad 3aref el nateega emta?,يا شباب حد عارف ال نتيجة إمتى?,Neutral,1,Franco Only,0,0.0
+100,هنخرج فين ال weekend da ؟,هنخرج فين ال weekend ده ؟,Neutral,1,Mixed (AR+EN+Franco),2,20.0

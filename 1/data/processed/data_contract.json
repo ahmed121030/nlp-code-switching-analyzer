@@ -1,0 +1,154 @@
+{
+  "project": "NLP Final Project — Option 1: Cross-Lingual Code-Switching Analyzer",
+  "owner": "Person 1 — Dataset Engineering & Preprocessing",
+  "random_seed": 42,
+  "split_ratio": "80% train / 10% val / 10% test (stratified, deduplicated before split)",
+  "labels": {
+    "lid": {
+      "AR": 0,
+      "EN": 1,
+      "OTHER": 2
+    },
+    "sentiment_3class": {
+      "Negative": 0,
+      "Neutral": 1,
+      "Positive": 2
+    },
+    "sentiment_4class": {
+      "Neutral": 0,
+      "Objective": 1,
+      "Positive": 2,
+      "Negative": 3
+    }
+  },
+  "vocab": {
+    "word_vocab_size": 18154,
+    "char_vocab_size": 256,
+    "special_tokens": [
+      "<PAD>=0",
+      "<UNK>=1",
+      "<BOS>=2",
+      "<EOS>=3"
+    ],
+    "fitted_on": "LID train + ASTD train_3class ONLY (zero val/test leakage)"
+  },
+  "datasets": {
+    "lid_ar_en": {
+      "source": "MagedSaeed/arabic-english-code-switching-text (MIT)",
+      "raw_rows": 12480,
+      "dropped_short_or_invalid": 307,
+      "dropped_duplicates_or_overlap": 47,
+      "clean_rows": 12126,
+      "train": 9700,
+      "val": 1213,
+      "test": 1213,
+      "code_switched_share_pct": 85.0,
+      "train_token_tag_counts": {
+        "AR": 102834,
+        "EN": 20506,
+        "OTHER": 10237
+      },
+      "train_token_class_weights": {
+        "0": 0.433,
+        "1": 2.1713,
+        "2": 4.3495
+      },
+      "gold20_eg_rows": 20,
+      "zeroshot_hineng_dev_rows": 744
+    },
+    "sentiment_astd": {
+      "raw_rows": 9694,
+      "dropped_empty": 0,
+      "dropped_duplicates": 62,
+      "dropped_gold_overlap": 0,
+      "clean_rows": 9632,
+      "variant_4class": {
+        "train": 7705,
+        "val": 963,
+        "test": 964,
+        "train_dist": {
+          "Objective": 5138,
+          "Negative": 1309,
+          "Neutral": 639,
+          "Positive": 619
+        },
+        "class_weights": {
+          "0": 3.0145,
+          "1": 0.3749,
+          "2": 3.1119,
+          "3": 1.4715
+        }
+      },
+      "variant_3class": {
+        "train": 7705,
+        "val": 963,
+        "test": 964,
+        "train_dist": {
+          "Neutral": 5777,
+          "Negative": 1309,
+          "Positive": 619
+        },
+        "class_weights": {
+          "0": 1.9621,
+          "1": 0.4446,
+          "2": 4.1492
+        }
+      },
+      "variant_3class_no_obj": {
+        "train": 2567,
+        "val": 321,
+        "test": 321,
+        "train_dist": {
+          "Negative": 1309,
+          "Neutral": 639,
+          "Positive": 619
+        },
+        "class_weights": {
+          "0": 0.6537,
+          "1": 1.3391,
+          "2": 1.3823
+        }
+      }
+    },
+    "self_annotated_team_gold": {
+      "total_rows_merged": 100,
+      "unique_aligned_gold_rows": 99,
+      "sentiment_dist": {
+        "Neutral": 35,
+        "Positive": 32,
+        "Negative": 32
+      },
+      "script_type_dist": {
+        "Mixed (AR+EN)": 32,
+        "Mixed (Franco+EN)": 31,
+        "Mixed (AR+EN+Franco)": 22,
+        "Franco Only": 9,
+        "Arabic Only": 4,
+        "Mixed (AR+Franco)": 1
+      },
+      "code_switched_share_pct": 81.82,
+      "warning": "Rows 51-75 (Fatimah Ahmed) were transcribed from PDF export b910a953-...pdf because the Dec 10 xlsx lacked them. Replace with fresh Google Sheets .xlsx once exported."
+    },
+    "egyptian_arabizi_corpus": {
+      "total_rows_3_shards": 571524,
+      "shard0_rows": 190508,
+      "sample_rows_for_eda": 10000,
+      "avg_words_per_doc": 366.43,
+      "median_words_per_doc": 319.0
+    }
+  },
+  "known_raw_data_warnings": [
+    "lid_hineng_test.csv in project root is Hindi-English UNLABELED test split (0 tags) — excluded from AR-EN training.",
+    "Official LinCE lid_msaea.zip (ritual.uh.edu) timed out during automated fetch and is MSA-Egyptian Arabic (Arabic script), NOT Arabic-English.",
+    "3-part Egyptian Arabizi parquet (~853 MB, 571,524 docs) is UNPAIRED raw text; parallel Franco->Arabic pairs were sourced from MIT-licensed rabeeeehh/arabizi-kit-corpus + arbml/Arabizi_Transliteration."
+  ],
+  "checksums_sha256_prefix": {
+    "lid_train.jsonl": "907686d91da6d59f",
+    "lid_val.jsonl": "e2f00127d8bd3e6b",
+    "lid_test.jsonl": "abcc51fac049daac",
+    "lid_test_gold_team.jsonl": "83239b39d46df3f0",
+    "sent_train_3class.csv": "334adf949851b5ea",
+    "sent_train_3class_no_obj.csv": "6603ebad8d09bbcb",
+    "word_vocab.json": "38d4cba106659771"
+  }
+}

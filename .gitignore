@@ -1,0 +1,43 @@
+# Large raw archives & shards (exceed GitHub 100 MB limit)
+*.rar
+*.zip
+train-00000-of-00001.parquet
+train-00000-of-00003.parquet
+train-00001-of-00003.parquet
+train-00002-of-00003.parquet
+1/data/raw/*.parquet
+1/data/raw/*.zip
+
+# Redundant intermediate / reference / study-only files (not needed for grading)
+1/data/interim/egyptian_arabizi_sample_10k.csv
+1/data/interim/astd_cleaned.csv
+1/data/processed/iaa/iaa_original_reference_DO_NOT_SHARE.csv
+1/data/processed/iaa/iaa_blind_sample_15rows.xlsx
+DEFENSE_GUIDE_AR.pdf
+DEFENSE_GUIDE_AR.md
+DEFENSE_SIMPLE_AR.pdf
+NLP_Final_Project.pdf
+b910a953-0954-4dc7-9928-1e8ad327e400.pdf
+lid_hineng_test.csv
+الشخص الأول Dataset Engineering & P.txt
+
+# Keep only the final best checkpoints in the repo (others stay locally)
+2/checkpoints/lr_1e3_drop_01_best.pt
+2/checkpoints/lr_3e4_drop_01_best.pt
+2/checkpoints/lr_3e4_drop_02_best.pt
+4/checkpoints/mtl_norm_nochar_best.pt
+4/checkpoints/mtl_raw_ablation_best.pt
+4/checkpoints/sep_lid_norm_best.pt
+4/checkpoints/sep_sent_norm_best.pt
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / Office temp files
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db

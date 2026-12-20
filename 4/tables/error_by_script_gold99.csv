@@ -1,0 +1,7 @@
+,raw_input_acc,franco_norm_acc,delta
+Arabic Only,1.0,1.0,0.0
+Franco Only,0.0172,0.9655,0.9483
+Mixed (AR+EN),0.9452,0.9452,0.0
+Mixed (AR+EN+Franco),0.6122,0.9932,0.381
+Mixed (AR+Franco),0.2,1.0,0.8
+Mixed (Franco+EN),0.3467,0.9899,0.6432

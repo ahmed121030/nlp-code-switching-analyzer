@@ -1,0 +1,13 @@
+{
+  "lr": 0.004,
+  "bs": 128,
+  "w_sent": 1.0,
+  "w_lid": 1.0,
+  "dropout": 0.15,
+  "wd": 0.01,
+  "epochs": 5,
+  "patience": 2,
+  "weighted_lid": false,
+  "weighted_sent": true,
+  "use_char": true
+}

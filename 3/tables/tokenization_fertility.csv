@@ -1,0 +1,16 @@
+dataset,category,n_words,mean_fertility,pct_split,pct_unk
+gold team (Franco-normalized),Arabic-script,206,1.65,52.43,0.0
+gold team (Franco-normalized),"Franco (Latin, tagged AR)",245,1.47,38.37,0.0
+gold team (Franco-normalized),Latin English,174,1.19,13.79,0.0
+gold team (Franco-normalized),Latin other,8,2.12,62.5,0.0
+gold team (Franco-normalized),Non-letter (num/punct/emoji),13,1.54,53.85,0.0
+gold team (raw),Arabic-script,206,1.65,52.43,0.0
+gold team (raw),"Franco (Latin, tagged AR)",245,1.9,55.51,0.0
+gold team (raw),Latin English,174,1.2,13.79,0.0
+gold team (raw),Latin other,8,2.0,62.5,0.0
+gold team (raw),Non-letter (num/punct/emoji),13,1.54,53.85,0.0
+silver test (raw),Arabic-script,12806,1.64,44.48,0.0
+silver test (raw),"Franco (Latin, tagged AR)",5,2.0,100.0,0.0
+silver test (raw),Latin English,2737,1.36,27.58,0.0
+silver test (raw),Latin other,1,4.0,100.0,0.0
+silver test (raw),Non-letter (num/punct/emoji),1340,1.62,61.94,0.0

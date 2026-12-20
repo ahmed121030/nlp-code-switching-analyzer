@@ -1,0 +1,8 @@
+task,model,silver_test,gold_team,gold20_eg_3cls,gold20_eg_2cls_present,gold20_eg_acc,extra
+LID,XLM-R (raw),0.9989,0.5823,0.6158,0.9238,0.9375,zero-shot Hi-En: 0.5980
+LID,XLM-R (Franco-normalized train+test),0.9998,0.889,0.629,0.9435,0.9643,Franco recall: 99.18%
+LID,XLM-R + Char-CNN (raw),0.9997,0.6381,0.6333,0.9499,0.9643,zero-shot Hi-En: 0.6596
+Sentiment,"XLM-R (raw, no_obj)",0.6715,0.4693,,,,
+Sentiment,"XLM-R (normalized train+test, no_obj)",0.6773,0.5627,,,,
+Sentiment,"XLM-R + Char-CNN (raw, no_obj)",0.6274,0.4179,,,,
+Sentiment,"XLM-R (full 3-class weighted, raw train)",0.5904,0.6058,,,,gold_team norm: 0.7213

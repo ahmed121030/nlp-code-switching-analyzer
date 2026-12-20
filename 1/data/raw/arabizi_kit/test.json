@@ -1,0 +1,349 @@
+{
+  "version": "0.2.0",
+  "description": "arabizikit held-out corpus, test split",
+  "entries": [
+    {
+      "id": "corp-00275",
+      "arabizi": "mettabbal 7elw e7na el etnein talabna 7alawyat shokolata",
+      "reference": "متقبل حلو إحنا الاثنين طلبنا حلويات شوكولاتة",
+      "dialect": "egyptian",
+      "note": "converted from Arabizi"
+    },
+    {
+      "id": "corp-00276",
+      "arabizi": "mardy nadafet el fondu2 men raw3et ta2m el este2bal el ra23een",
+      "reference": "مرضي نظّفت الفوندو من روعة طعم الاستقبال الراقصين",
+      "dialect": "egyptian",
+      "note": "Egyptian informal, meaning unclear in source"
+    },
+    {
+      "id": "corp-00277",
+      "arabizi": "el 5adamat nezafa",
+      "reference": "الخدمات نظافة",
+      "dialect": "egyptian",
+      "note": "Converted from Arabizi"
+    },
+    {
+      "id": "corp-00278",
+      "arabizi": "gameela moree7a el nazaafa",
+      "reference": "جميلة مريحة النظافة",
+      "dialect": "egyptian",
+      "note": ""
+    },
+    {
+      "id": "corp-00279",
+      "arabizi": "mawzafeen mozheleen 3esht 2odam el makan dah 7awaly senteen",
+      "reference": "موظفين مزهولين عشت قدام المكان ده حوالي سنتين",
+      "dialect": "egyptian",
+      "note": "informal Egyptian Arabic"
+    },
+    {
+      "id": "corp-00280",
+      "arabizi": "marrat yedayya3o el sayara shy 3areeb",
+      "reference": "مرة يدعيوا العربية شي عريب",
+      "dialect": "egyptian",
+      "note": "converted from Arabizi"
+    },
+    {
+      "id": "corp-00281",
+      "arabizi": "el batates kanet a7la kanet betetbo5 ma3 3osaret el 5anzeer le sa3at el batates kanet tarya",
+      "reference": "البطاطس كانت أحلى وكانت بتتبوخ مع عشرة الخنزير لساعات البطاطس كانت طايرة",
+      "dialect": "egyptian",
+      "note": "Approximate informal rendering of the spoken Egyptian sentence"
+    },
+    {
+      "id": "corp-00282",
+      "arabizi": "momtaz 2a3gabny el makan",
+      "reference": "ممتاز عجبني المكان",
+      "dialect": "egyptian",
+      "note": ""
+    },
+    {
+      "id": "corp-00283",
+      "arabizi": "be shedda el mawqe3 momtaz geddan geddan geddan",
+      "reference": "بشدّة الموقع ممتاز جداً جداً",
+      "dialect": "egyptian",
+      "note": "repetition of \\\"جداً\\\" for emphasis"
+    },
+    {
+      "id": "corp-00284",
+      "arabizi": "ba3dein garrab salatet el tuna el mashweya",
+      "reference": "بعدين جرب سلطة التونة المشوية",
+      "dialect": "egyptian",
+      "note": "informal Egyptian phrasing"
+    },
+    {
+      "id": "corp-00285",
+      "arabizi": "share3 clinton ba2a makan ma3rouf 2awi lel fetar",
+      "reference": "شارع كلينتون بقى مكان معروف قوي للفطار",
+      "dialect": "egyptian",
+      "note": "Egyptian colloquial"
+    },
+    {
+      "id": "corp-00286",
+      "arabizi": "a7san taba2 gebto",
+      "reference": "أحسن طبق جبتُه",
+      "dialect": "egyptian",
+      "note": ""
+    },
+    {
+      "id": "corp-00287",
+      "arabizi": "e7na mo3gabin kobar be dish",
+      "reference": "إحنا معجبين كبير بالديش",
+      "dialect": "egyptian",
+      "note": "Egyptian slang, \"ehna\" for \"we\""
+    },
+    {
+      "id": "corp-00288",
+      "arabizi": "7agazt gena7 3orfa wa7eda",
+      "reference": "حجزت جنب عرفة واحدة",
+      "dialect": "egyptian",
+      "note": "Egyptian usage of \"3orfa\" for \"row\""
+    },
+    {
+      "id": "corp-00289",
+      "arabizi": "ra2e3 gamee3 el 5adamat metwafra 2areeba nadeef",
+      "reference": "رائع جمع الخدمات متوفرة قريبة نظيف",
+      "dialect": "egyptian",
+      "note": "Converted from Arabizi"
+    },
+    {
+      "id": "corp-00290",
+      "arabizi": "makan 7elw lel mawa3eed",
+      "reference": "مكان حلو للمواعيد",
+      "dialect": "egyptian",
+      "note": ""
+    },
+    {
+      "id": "corp-00291",
+      "arabizi": "baseet 7awaly 3alashan astamte3 bel gaw",
+      "reference": "بسيط حوايا عشان أستمتع بالجو",
+      "dialect": "egyptian",
+      "note": "7awaly interpreted as حوايا"
+    },
+    {
+      "id": "corp-00292",
+      "arabizi": "boofeeh el eftar nafso kol yoom ma yet3ayyar shy2 feeh",
+      "reference": "بوفيه الإفطار نفسه كل يوم ما يتغير شيء فيه",
+      "dialect": "egyptian",
+      "note": "informal Egyptian rendering"
+    },
+    {
+      "id": "corp-00293",
+      "arabizi": "sahleen el ta3amol",
+      "reference": "سهلين التعامل",
+      "dialect": "egyptian",
+      "note": "informal orthography, no diacritics"
+    },
+    {
+      "id": "corp-00294",
+      "arabizi": "homa yedo2o 3aleek 3ashan tetla3 12 fashl",
+      "reference": "هم يدوا عليك عشان تطلع 12 فشل",
+      "dialect": "egyptian",
+      "note": "colloquial Egyptian, numeral kept as Arabic numeral"
+    },
+    {
+      "id": "corp-00295",
+      "arabizi": "lam na5oz 3er qot3eten shokolata",
+      "reference": "لم نأخذ قرطعتين شوكولاتة",
+      "dialect": "egyptian",
+      "note": "Egyptian colloquial"
+    },
+    {
+      "id": "corp-00296",
+      "arabizi": "tam zalek ba3d 3edet 2ayam el wifi bel dor 6 da3if gidan",
+      "reference": "تم ذاك بعد أيام الواي فاي بالدور ٦ ضعيف جدا",
+      "dialect": "egyptian",
+      "note": "informal Egyptian"
+    },
+    {
+      "id": "corp-00297",
+      "arabizi": "ba3d el etsal b sa7eb el fondo2 tam ta3yeer el 3orfa b 3orfa mo2arba leha bel 7agm laken 3ala el 2a2al feha television matba5",
+      "reference": "بعد الاتصال بصاحب الفندق تم تغيير الغرفة بغرفة مؤربة لها بالحجم لكن على الأقل فيها تلفزيون مطبخ",
+      "dialect": "egyptian",
+      "note": "phrase \\\"mo2arba\\\" interpreted as مؤربة (furnished)"
+    },
+    {
+      "id": "corp-00298",
+      "arabizi": "noss beeda masloo2a masloo2a b zeyada mesh shayfeen el 3alaqa beinaha",
+      "reference": "نص بيضا مسلوقة مسلوقة بزايادة مش شايفين العلاقة بينها",
+      "dialect": "egyptian",
+      "note": "Egyptian colloquial, uses \"mesh\" and \"zayada\""
+    },
+    {
+      "id": "corp-00299",
+      "arabizi": "2ella 7ammamat sara7a nademt",
+      "reference": "إلى الحمامات صراحة ندمت",
+      "dialect": "egyptian",
+      "note": "Interpretation of '2ella' as إلى"
+    },
+    {
+      "id": "corp-00300",
+      "arabizi": "5aletoona ne7es enena fe betna",
+      "reference": "خلّتنا نحس إننا في بيتنا",
+      "dialect": "egyptian",
+      "note": ""
+    },
+    {
+      "id": "corp-00301",
+      "arabizi": "fe ta2yeemy el 300 ba3ty 5 nogoom fe madeenet el 7obb el a5awy",
+      "reference": "في تقييمي الـ300 بعثتي 5 نجوم في مدينة الحب الأخوي",
+      "dialect": "other",
+      "note": "Interpretation may be ambiguous"
+    },
+    {
+      "id": "corp-00302",
+      "arabizi": "bantalon jeans marfoo3 maye3neesh enny mesh asta7eq nafs el mo3amala sama3tany tayyeb 2ee 7ekayet el 2osloob el mota3aly elly el 2amaken de betesaddaro geet hena marrteen 2awwal marra kanet el leila el talta men el 5edma",
+      "reference": "بنطلون جينز مرفوع مايعنّش إني مش أستحق نفس المعاملة سمعتني طيب إيه حكاية الأسلوب المتعالي اللي الأماكن دي بتسعدوا جيت هنا مرة أول مرة كانت الليلة التالتة من الخدمة",
+      "dialect": "other",
+      "note": "mix of MSA and colloquial, dialect not clearly identifiable"
+    },
+    {
+      "id": "corp-00303",
+      "arabizi": "ka2annak fel maldives",
+      "reference": "كأنك في مالديف",
+      "dialect": "other",
+      "note": ""
+    },
+    {
+      "id": "corp-00304",
+      "arabizi": "el2t3ma mo2abl 2eemt elskn",
+      "reference": "الاعتمة مقابل إيمت السكن",
+      "dialect": "other",
+      "note": "Unclear phrase, interpreted loosely"
+    },
+    {
+      "id": "corp-00305",
+      "arabizi": "mory7a el nazaafa gidan momtaza",
+      "reference": "مريحة النظافة جدا ممتازة",
+      "dialect": "msa",
+      "note": "Neutral sentence, no strong dialectal features."
+    },
+    {
+      "id": "corp-00306",
+      "arabizi": "farra7na henaka",
+      "reference": "فرحنا هناك",
+      "dialect": "msa",
+      "note": "converted from Arabizi"
+    },
+    {
+      "id": "corp-00307",
+      "arabizi": "ra2e3 nazaafet el fondu2",
+      "reference": "رائق نظافة الفوندو",
+      "dialect": "msa",
+      "note": "converted from Arabizi"
+    },
+    {
+      "id": "corp-00308",
+      "arabizi": "maw2e3 memayaz geddan",
+      "reference": "موقع مميز جدًا",
+      "dialect": "msa",
+      "note": ""
+    },
+    {
+      "id": "corp-00309",
+      "arabizi": "asharoo be annahom sawfa yaqoomoon be e7dar cake lel 3orfa",
+      "reference": "أشاروا بأنهم سوف يقومون بإحضار كيك للعرَفة",
+      "dialect": "msa",
+      "note": "converted from Arabizi"
+    },
+    {
+      "id": "corp-00310",
+      "arabizi": "ra2e3 gdn el maw2e3 momtaz",
+      "reference": "رائع جدا الموقع ممتاز",
+      "dialect": "msa",
+      "note": "Standard Arabic rendering"
+    },
+    {
+      "id": "corp-00311",
+      "arabizi": "a5eeran kont haddyloh 5 negoum law kont fe dawamet zamaneya",
+      "reference": "اخرًا كنت هدي له 5 نجوم لو كنت في دوام زمانية",
+      "dialect": "msa",
+      "note": ""
+    },
+    {
+      "id": "corp-00312",
+      "arabizi": "men afdal el tagareb el montag gidan raqy nazeef",
+      "reference": "من أفضل التجارب المنتجة جدا راقي نظيف",
+      "dialect": "msa",
+      "note": "General statement, no dialectal clues."
+    },
+    {
+      "id": "corp-00313",
+      "arabizi": "el fann mesh dayman ra2e3",
+      "reference": "الفن مش دايمًا رائع",
+      "dialect": "msa",
+      "note": "standard structure"
+    },
+    {
+      "id": "corp-00314",
+      "arabizi": "tanzeef el3orfa",
+      "reference": "تنظيف العرفة",
+      "dialect": "msa",
+      "note": ""
+    },
+    {
+      "id": "corp-00315",
+      "arabizi": "estetsna2y el5edma",
+      "reference": "استثناء الخدمة",
+      "dialect": "msa",
+      "note": "formal wording"
+    },
+    {
+      "id": "corp-00316",
+      "arabizi": "soholet tasgeel 2el dokhool",
+      "reference": "سهلت تسجيل الدخول",
+      "dialect": "msa",
+      "note": "Standard expression, no strong dialectal markers"
+    },
+    {
+      "id": "corp-00317",
+      "arabizi": "gayeda el 5edma",
+      "reference": "جيدة الخدمة",
+      "dialect": "msa",
+      "note": ""
+    },
+    {
+      "id": "corp-00318",
+      "arabizi": "2aymet el a6ba2 el fayza momken testamerr",
+      "reference": "قائمة الأصدقاء الفايزة ممكن تستمر",
+      "dialect": "msa",
+      "note": "converted from Arabizi"
+    },
+    {
+      "id": "corp-00319",
+      "arabizi": "masa7at kebeera",
+      "reference": "مساحة كبيرة",
+      "dialect": "msa",
+      "note": "standard expression"
+    },
+    {
+      "id": "corp-00320",
+      "arabizi": "afkar kan motanawwe3",
+      "reference": "أفكار كانت متنوعة",
+      "dialect": "msa",
+      "note": ""
+    },
+    {
+      "id": "corp-00321",
+      "arabizi": "metro mashy 10 daqayeq ansa7 bel eqama feeh",
+      "reference": "المترو ماشي 10 دقائق أنصح بالقيام فيه",
+      "dialect": "msa",
+      "note": "Neutral/standard Arabic"
+    },
+    {
+      "id": "corp-00322",
+      "arabizi": "awalan el zowgeen elly ganbena elly kanw bey3amlo dawsha fظee3a kanw beyetkalmo 3an nafsom kteer kanahom mohtameen bel akl fe leqa2",
+      "reference": "أولاً الزوجين اللي جنبنا اللي كانوا يعملوا دوشة فضية كانوا بيتكلموا عن نفسهم كتير كانوا مهتمين بالأكل في لقاء",
+      "dialect": "levantine",
+      "note": ""
+    },
+    {
+      "id": "corp-00323",
+      "arabizi": "raqy atamanna el estemrar be hal shakal la shy2",
+      "reference": "راقي أتمنى الاستمرار بهالشكل لا شيء",
+      "dialect": "levantine",
+      "note": ""
+    }
+  ]
+}

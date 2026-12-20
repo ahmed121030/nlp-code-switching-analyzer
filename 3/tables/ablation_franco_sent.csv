@@ -1,0 +1,5 @@
+trained_on,evaluated_on,astd_test_macroF1,gold_team_macroF1,gold_team_CI95
+raw,raw,0.6715,0.4693,"(0.399, 0.544)"
+raw,norm,0.6785,0.5121,"(0.428, 0.595)"
+norm,raw,0.6525,0.5015,"(0.408, 0.59)"
+norm,norm,0.6773,0.5627,"(0.479, 0.65)"

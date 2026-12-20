@@ -1,0 +1,364 @@
+{
+  "selected_experiment": "lr_1e3_drop_01",
+  "best_validation_macro_f1": 0.9457008856848274,
+  "test_loss": 0.08697285169904401,
+  "test_token_micro_f1": 0.9613,
+  "test_token_macro_f1": 0.9465835500333973,
+  "test_token_accuracy": 0.9612765705488779,
+  "test_switch_boundary_f1": 0.8806,
+  "test_gold_team_token_f1_micro": 0.8591,
+  "test_gold_team_token_f1_macro": 0.6981,
+  "test_gold20_eg_token_f1_micro": 0.8661,
+  "test_tokens": 16889,
+  "device": "cpu",
+  "best_checkpoint": "D:\\universty courses\\4\\1\\NLP\\project\\2\\checkpoints\\lr_1e3_drop_01_best.pt",
+  "error_analysis": {
+    "test_ar_en": {
+      "split": "test_ar_en",
+      "token_f1_micro": 0.9613,
+      "token_f1_macro": 0.9466,
+      "accuracy": 0.9613,
+      "n_tokens": 16889,
+      "switch_boundary_f1": 0.8806,
+      "n_boundary_tokens": 2630,
+      "by_switch": {
+        "no_switch": 0.9975,
+        "has_switch": 0.9553
+      },
+      "by_script": {
+        "Arabic Only": {
+          "n_tokens": 2343,
+          "token_f1_micro": 0.9979
+        },
+        "English Only": {
+          "n_tokens": 23,
+          "token_f1_micro": 0.9565
+        },
+        "Mixed (AR+EN)": {
+          "n_tokens": 14484,
+          "token_f1_micro": 0.9555
+        },
+        "Mixed (AR+EN+Franco)": {
+          "n_tokens": 28,
+          "token_f1_micro": 0.8929
+        },
+        "Mixed (AR+Franco)": {
+          "n_tokens": 11,
+          "token_f1_micro": 1.0
+        }
+      },
+      "qualitative": [
+        {
+          "id": "cs_ar_en_441",
+          "text": "إعلاناتها كلها، يا عزيزي، خلّيني أقولّك، ما جابتش سيرة الـGames نهائيًا،",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR AR AR AR AR AR AR AR AR AR EN AR",
+          "pred": "AR AR AR AR AR AR AR AR AR AR EN AR"
+        },
+        {
+          "id": "cs_ar_en_4000",
+          "text": "فترة معروفة بالـWarlord Era،",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR AR EN EN AR",
+          "pred": "AR AR AR AR EN AR"
+        },
+        {
+          "id": "cs_ar_en_7712",
+          "text": "المعروف باسم Chip 4",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR AR EN OTHER",
+          "pred": "AR AR EN OTHER"
+        },
+        {
+          "id": "cs_ar_en_8124",
+          "text": "ساعات ببقى يعني عارف ال moments of glory دي بتيجي ساعات",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR AR AR AR EN EN EN AR AR AR",
+          "pred": "AR AR AR AR AR EN EN AR AR AR AR"
+        },
+        {
+          "id": "cs_ar_en_4280",
+          "text": "عشان الـTimer بتاعها ما كملش،",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR AR EN AR AR AR",
+          "pred": "AR AR EN AR AR AR"
+        },
+        {
+          "id": "cs_ar_en_7764",
+          "text": "دا، يا عززي، مش Multitasker، ولا بيهوّي على الحبايب.",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR AR AR EN AR AR AR AR AR OTHER",
+          "pred": "AR AR AR AR AR AR AR AR AR AR OTHER"
+        },
+        {
+          "id": "cs_ar_en_736",
+          "text": "!This is life معلش، اجمد!",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "OTHER EN EN EN AR AR OTHER",
+          "pred": "OTHER EN EN EN AR AR OTHER"
+        },
+        {
+          "id": "cs_ar_en_7595",
+          "text": "يعني غير إن انا بروح التمرين حتى لما ببقى قاعد في البيت كده ب .. بخش ب .. بت .. بتعلم عن الموضوع بشوف فيديوهات بقرا عن ال rules و كده بس مش أكتر يعني",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR AR AR AR AR AR AR AR AR AR AR AR AR AR OTHER OTHER AR AR OTHER OTHER AR OTHER OTHER AR AR AR AR AR AR AR AR EN AR AR AR AR AR AR",
+          "pred": "AR AR AR AR AR AR AR AR AR AR AR AR AR AR OTHER OTHER AR AR OTHER OTHER AR OTHER OTHER AR AR AR AR AR AR AR AR EN AR AR AR AR AR AR"
+        },
+        {
+          "id": "cs_ar_en_8860",
+          "text": "Okay طيب هل عندك هواية معينة بتحب تعملها في وقتك الفاضي؟",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "EN AR AR AR AR AR AR AR AR AR AR",
+          "pred": "EN AR AR AR AR AR AR AR AR EN AR"
+        },
+        {
+          "id": "cs_ar_en_9409",
+          "text": "موقع Essentially Sports بيعتبره المدير المالي لـ\"رونالدو\"،",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR EN EN AR AR AR AR OTHER AR OTHER AR",
+          "pred": "AR AR EN AR AR AR AR OTHER AR OTHER AR"
+        }
+      ]
+    },
+    "test_gold_team": {
+      "split": "test_gold_team",
+      "token_f1_micro": 0.8591,
+      "token_f1_macro": 0.6981,
+      "accuracy": 0.8591,
+      "n_tokens": 646,
+      "switch_boundary_f1": 0.76,
+      "n_boundary_tokens": 175,
+      "by_switch": {
+        "no_switch": 0.8624,
+        "has_switch": 0.8585
+      },
+      "by_script": {
+        "Arabic Only": {
+          "n_tokens": 18,
+          "token_f1_micro": 1.0
+        },
+        "Franco Only": {
+          "n_tokens": 58,
+          "token_f1_micro": 0.931
+        },
+        "Mixed (AR+EN)": {
+          "n_tokens": 219,
+          "token_f1_micro": 0.8447
+        },
+        "Mixed (AR+EN+Franco)": {
+          "n_tokens": 147,
+          "token_f1_micro": 0.9048
+        },
+        "Mixed (AR+Franco)": {
+          "n_tokens": 5,
+          "token_f1_micro": 1.0
+        },
+        "Mixed (Franco+EN)": {
+          "n_tokens": 199,
+          "token_f1_micro": 0.804
+        }
+      },
+      "qualitative": [
+        {
+          "id": "team_1",
+          "text": "el movie كانت gamda gedan",
+          "script_type": "Mixed (AR+EN+Franco)",
+          "correct": 1,
+          "gold": "AR EN AR AR AR",
+          "pred": "AR EN AR AR AR"
+        },
+        {
+          "id": "team_2",
+          "text": "مش قادر اصدق الـ update الجديد ده trash",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR AR AR EN AR AR EN",
+          "pred": "AR AR AR AR EN AR AR AR"
+        },
+        {
+          "id": "team_3",
+          "text": "الفيلم ده overhyped اوي وممل بصراحة",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR EN AR AR AR",
+          "pred": "AR AR AR AR AR AR"
+        },
+        {
+          "id": "team_4",
+          "text": "3ayez a3raf el price kam لو سمحت",
+          "script_type": "Mixed (AR+EN+Franco)",
+          "correct": 1,
+          "gold": "AR AR AR EN AR AR AR",
+          "pred": "AR AR AR EN AR AR AR"
+        },
+        {
+          "id": "team_5",
+          "text": "ya gma3a el game de amazing bgd 🔥",
+          "script_type": "Mixed (Franco+EN)",
+          "correct": 0,
+          "gold": "AR AR AR EN AR EN AR OTHER",
+          "pred": "AR AR AR EN EN AR AR AR"
+        },
+        {
+          "id": "team_6",
+          "text": "الشحن اتأخر 5 ايام و الـ support مش بيرد",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR AR OTHER AR AR AR EN AR AR",
+          "pred": "AR AR OTHER AR AR AR EN AR AR"
+        },
+        {
+          "id": "team_7",
+          "text": "الدحيح is literally amazing",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "OTHER EN EN EN",
+          "pred": "AR EN AR AR"
+        },
+        {
+          "id": "team_8",
+          "text": "دة تقريبا احسن كورس flutter",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR AR AR EN",
+          "pred": "AR AR AR AR AR"
+        },
+        {
+          "id": "team_9",
+          "text": "Youre begad tayebeen gedan",
+          "script_type": "Mixed (Franco+EN)",
+          "correct": 0,
+          "gold": "EN AR AR AR",
+          "pred": "AR AR AR AR"
+        },
+        {
+          "id": "team_10",
+          "text": "Shokran for your words of advice",
+          "script_type": "Mixed (Franco+EN)",
+          "correct": 0,
+          "gold": "AR EN EN EN EN EN",
+          "pred": "EN EN EN EN EN EN"
+        }
+      ]
+    },
+    "test_gold20_eg": {
+      "split": "test_gold20_eg",
+      "token_f1_micro": 0.8661,
+      "token_f1_macro": 0.7335,
+      "accuracy": 0.8661,
+      "n_tokens": 112,
+      "switch_boundary_f1": 0.7027,
+      "n_boundary_tokens": 37,
+      "by_switch": {
+        "no_switch": 1.0,
+        "has_switch": 0.8256
+      },
+      "by_script": {
+        "Arabic Only": {
+          "n_tokens": 26,
+          "token_f1_micro": 1.0
+        },
+        "Mixed (AR+EN)": {
+          "n_tokens": 73,
+          "token_f1_micro": 0.8767
+        },
+        "Mixed (Franco+EN)": {
+          "n_tokens": 13,
+          "token_f1_micro": 0.5385
+        }
+      },
+      "qualitative": [
+        {
+          "id": "ar-EG-cs-001",
+          "text": "عايز أبعت email للمدير دلوقتي حالا",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR EN AR AR AR",
+          "pred": "AR AR AR AR AR AR"
+        },
+        {
+          "id": "ar-EG-cs-002",
+          "text": "عندي meeting مهم الساعة تلاتة مع manager",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR EN AR AR AR AR EN",
+          "pred": "AR EN AR AR AR AR EN"
+        },
+        {
+          "id": "ar-EG-cs-003",
+          "text": "project ده لسه مش خالص والتسليم بكرة",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "EN AR AR AR AR AR AR",
+          "pred": "EN AR AR AR AR AR AR"
+        },
+        {
+          "id": "ar-EG-cs-004",
+          "text": "شفت video حلو عن العربية automatic",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR EN AR AR AR EN",
+          "pred": "AR EN AR AR AR AR"
+        },
+        {
+          "id": "ar-EG-cs-005",
+          "text": "laptop بتاعي وقع والشاشة اتكسرت",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "EN AR AR AR AR",
+          "pred": "EN AR AR AR AR"
+        },
+        {
+          "id": "ar-EG-cs-006",
+          "text": "نسيت password بتاع email تاني",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR EN AR EN AR",
+          "pred": "AR AR AR AR AR"
+        },
+        {
+          "id": "ar-EG-cs-007",
+          "text": "أنا think ده model غالي شوية",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR EN AR EN AR AR",
+          "pred": "AR EN AR EN AR AR"
+        },
+        {
+          "id": "ar-EG-cs-008",
+          "text": "وديت العربية garage عشان engine بيسخن",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "AR AR EN AR EN AR",
+          "pred": "AR AR AR AR AR AR"
+        },
+        {
+          "id": "ar-EG-cs-009",
+          "text": "delivery اتأخر والطلب لسه ما وصلش",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 0,
+          "gold": "EN AR AR AR AR AR",
+          "pred": "AR AR AR AR AR AR"
+        },
+        {
+          "id": "ar-EG-cs-010",
+          "text": "في offer حلو النهاردة والخصم كبير قوي",
+          "script_type": "Mixed (AR+EN)",
+          "correct": 1,
+          "gold": "AR EN AR AR AR AR AR",
+          "pred": "AR EN AR AR AR AR AR"
+        }
+      ]
+    }
+  }
+}

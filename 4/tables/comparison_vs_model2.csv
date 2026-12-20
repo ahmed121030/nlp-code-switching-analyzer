@@ -1,0 +1,5 @@
+System,Backbone,# Models,Total Params,LID Silver mF1,LID Gold99 mF1,Gold20 (2-cls),Sent ASTD mF1,Sent Gold99 mF1
+"Model 2 — XLM-R Separate (Raw, Person 3)",xlm-roberta-base (GPU),2,~556M (2 × 278M),0.9989,0.5823,0.9238,0.6715,0.4693
+"Model 2 — XLM-R Separate (Norm, Person 3)",xlm-roberta-base (GPU),2,~556M (2 × 278M),0.9998,0.889,0.9435,0.6773,0.5627
+"Model 3 Baseline — Separate (local_bigru_char, Norm)",local_bigru_char,2,"4,218,142",0.9907,0.8644,0.9434,0.4277,0.4919
+"Model 3 Main — Multitask (local_bigru_char, Norm)",local_bigru_char,1,"2,109,071",0.9887,0.8517,0.9406,0.3783,0.3695

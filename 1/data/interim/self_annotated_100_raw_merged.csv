@@ -1,0 +1,101 @@
+﻿id,annotator,raw_text,lang_tags,normalized_text_orig,sentiment,script_type_orig,source_file
+1,Ahmed,el movie كانت gamda gedan,AR EN AR AR AR,الـ movie كانت جامدة جدا,Positive,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+2,Ahmed,مش قادر اصدق الـ update الجديد ده trash,AR AR AR AR EN AR AR EN,مش قادر أصدق الـ update الجديد ده trash,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+3,Ahmed,الفيلم ده overhyped اوي وممل بصراحة,AR AR EN AR AR AR,الفيلم ده overhyped أوي وممل بصراحة,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+4,Ahmed,3ayez a3raf el price kam لو سمحت,AR AR AR EN AR AR AR,عايز أعرف الـ price كام لو سمحت,Neutral,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+5,Ahmed,ya gma3a el game de amazing bgd 🔥,AR AR AR EN AR EN AR OTHER,يا جماعة الـ game دي amazing بجد 🔥,Positive,Mixed (Franco+EN),takeout_xlsx_20261210
+6,Ahmed,الشحن اتأخر 5 ايام و الـ support مش بيرد,AR AR OTHER AR AR AR EN AR AR,الشحن اتأخر 5 أيام و الـ support مش بيرد,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+7,Ahmed,الدحيح is literally amazing,OTHER EN EN EN,الدحيح is literally amazing,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+8,Ahmed,دة تقريبا احسن كورس flutter,AR AR AR AR EN,ده تقريبا أحسن كورس flutter,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+9,Ahmed,Youre begad tayebeen gedan,EN AR AR AR,Youre بجد طيبين جدا,Positive,Mixed (Franco+EN),takeout_xlsx_20261210
+10,Ahmed,Shokran for your words of advice,AR EN EN EN EN EN,شكرا for your words of advice,Positive,Mixed (Franco+EN),takeout_xlsx_20261210
+11,Ahmed,This is to7fa U make me laugh,EN EN AR EN EN EN EN,This is تحفة U make me laugh,Positive,Mixed (Franco+EN),takeout_xlsx_20261210
+12,Ahmed,كورس cs50p بتاع edx هيكون كويس جدا,AR OTHER AR OTHER AR AR AR,كورس cs50p بتاع edx هيكون كويس جدا,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+13,Ahmed,tagroba msh lazeza awy w l batats msh crunchy,AR AR AR AR AR AR AR AR EN,تجربة مش لذيذة أوي والبطاطس مش crunchy,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+14,Ahmed,Ahh bgd el mwdo3 irritating f3ln,AR AR AR AR EN AR,آه بجد الموضوع irritating فعلا,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+15,Ahmed,please tell me dh mesh bgd,EN EN EN AR AR AR,please tell me ده مش بجد,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+16,Ahmed,الحريفة Overrated ناقش بإحترام it's just a movie,OTHER EN AR AR EN EN EN EN,الحريفة Overrated ناقش باحترام it's just a movie,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+17,Ahmed,Watchdogs 2 متتلعبش اكتر من ٤ ساعات بحد اقصى,OTHER OTHER AR AR AR OTHER AR AR AR,Watchdogs 2 متتلعبش أكتر من 4 ساعات بحد أقصى,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+18,Ahmed,Bsraha aywa mkountsh 3rfa en f nas ghareeba kda,AR AR AR AR AR AR AR AR AR,بصراحة أيوة مكنتش عارفة إن في ناس غريبة كده,Negative,Franco Only,takeout_xlsx_20261210
+19,Ahmed,fa kont 3ayez as2al 3al budget,AR AR AR AR AR EN,فـ كنت عايز أسأل على الـ budget,Neutral,Mixed (Franco+EN),takeout_xlsx_20261210
+20,Ahmed,sharekat kteer awy ba2et te/integrate el ai fel business,AR AR AR AR EN AR EN AR EN,شركات كتير أوي بقت تـ integrate الـ ai في الـ business,Neutral,Mixed (Franco+EN),takeout_xlsx_20261210
+21,Ahmed,ايه اكبر مشكلة بتواجهك ك laptop جيمر؟,AR AR AR AR AR EN AR,إيه أكبر مشكلة بتواجهك كـ laptop جيمر؟,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+22,Ahmed,من دول اعتقد days gone او L.A Noire,AR AR AR OTHER OTHER AR OTHER OTHER,من دول أعتقد days gone أو L.A Noire,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+23,Ahmed,أعمل إيه علشان إشتغل backend,AR AR AR AR EN,أعمل إيه علشان أشتغل backend,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+24,Ahmed,النقطة المهمة هنا ان الفيلم مش overrated هو overhyped,AR AR AR AR AR AR EN AR EN,النقطة المهمة هنا إن الفيلم مش overrated هو overhyped,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+25,Ahmed,هل كورس Route في ال Flutter كويس,AR AR OTHER AR AR EN AR,هل كورس Route في الـ Flutter كويس,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+26,Engy Ahmed Ali,el service هنا momtaz bgd,AR EN AR AR AR,الـ service هنا ممتاز بجد,Positive,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+27,Engy Ahmed Ali,                    الاكل كان fresh و طعمه تحفة,AR AR EN AR AR AR,الأكل كان fresh و طعمه تحفة,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+28,Engy Ahmed Ali,el app bey crash kol shwaya,AR EN AR EN AR AR,الـ app بي crash كل شوية,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+29,Engy Ahmed Ali,ممكن اعرف ميعاد الـ delivery امتى؟,AR AR AR AR EN AR,ممكن أعرف ميعاد الـ delivery إمتى؟,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+30,Engy Ahmed Ali,el camera بتاعت el phone de perfect 😍,AR EN AR AR EN AR EN OTHER,الـ camera بتاعت الـ phone دي perfect 😍,Positive,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+31,Engy Ahmed Ali,النت بطئ جدا و الـ customer service مش بيساعد,AR AR AR AR AR EN EN AR AR,النت بطيء جدا و الـ customer service مش بيساعد,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+32,Engy Ahmed Ali,hwa el course online wala offline?,AR AR EN EN AR EN,هو الـ course online ولا offline؟,Neutral,Mixed (Franco+EN),takeout_xlsx_20261210
+33,Engy Ahmed Ali,انا مبسوط اوي بالـ offer الجديد,AR AR AR AR EN AR,أنا مبسوط أوي بالـ offer الجديد,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+34,Engy Ahmed Ali,el battery bt5las bsor3a awy 😡,AR EN AR AR AR OTHER,الـ battery بتخلص بسرعة أوي 😡,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+35,Engy Ahmed Ali,3ayza a7gez ticket le yom el 5amees,AR AR EN AR AR AR AR,عايزة أحجز ticket ليوم الخميس,Neutral,Mixed (Franco+EN),takeout_xlsx_20261210
+36,Engy Ahmed Ali,الـ design شيك جدا و الـ quality عالية,AR EN AR AR AR AR EN AR,الـ design شيك جدا و الـ quality عالية,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+37,Engy Ahmed Ali,el match embare7 kan boring gedan,AR EN AR AR EN AR,الـ match امبارح كان boring جدا,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+38,Engy Ahmed Ali,هو الـ store بيقفل الساعة 11 ؟,AR AR EN AR AR OTHER OTHER,هو الـ store بيقفل الساعة 11 ؟,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+39,Engy Ahmed Ali,best series shoftaha el sana de ❤️,EN EN AR AR AR AR OTHER,best series شفتها السنة دي ❤️,Positive,Mixed (Franco+EN),takeout_xlsx_20261210
+40,Engy Ahmed Ali,الـ order وصل ناقص و محدش بيرد عليا,AR EN AR AR AR AR AR AR,الـ order وصل ناقص و محدش بيرد عليا,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+41,Engy Ahmed Ali,momken teb3atly el location?,AR AR AR EN,ممكن تبعتلي الـ location؟,Neutral,Mixed (Franco+EN),takeout_xlsx_20261210
+42,Engy Ahmed Ali,الـ team عمل شغل هايل في الـ project 👏,AR EN AR AR AR AR AR EN OTHER,الـ team عمل شغل هايل في الـ project 👏,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+43,Engy Ahmed Ali,el password msh sha8al w ana zhe2t,AR EN AR AR AR AR AR,الـ password مش شغال و أنا زهقت,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+44,Engy Ahmed Ali,الخدمة كانت ممتازة جدا,AR AR AR AR,الخدمة كانت ممتازة جدا,Positive,Arabic Only,takeout_xlsx_20261210
+45,Engy Ahmed Ali,el akl kan gamed awy,AR AR AR AR AR,الأكل كان جامد أوي,Positive,Franco Only,takeout_xlsx_20261210
+46,Engy Ahmed Ali,el size el available eh لو سمحتي؟,AR EN AR EN AR AR AR,الـ size الـ available إيه لو سمحتي؟,Neutral,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+47,Engy Ahmed Ali,el refund lesa mawaslsh men 2 weeks 😤,AR EN AR AR AR OTHER EN OTHER,الـ refund لسه موصلش من 2 weeks 😤,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+48,Engy Ahmed Ali,شكرا على الـ support السريع 🙏,AR AR AR EN AR OTHER,شكرا على الـ support السريع 🙏,Positive,Mixed (AR+EN),takeout_xlsx_20261210
+49,Engy Ahmed Ali,el net wa7esh gedan el naharda,AR AR AR AR AR AR,النت وحش جدا النهارده,Negative,Franco Only,takeout_xlsx_20261210
+50,Engy Ahmed Ali,السعر over جدا و الخامة وحشة,AR EN AR AR AR AR,السعر over جدا و الخامة وحشة,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+51,Fatimah Ahmed,ana ta3ban nafseyan w mesh 3ayez akalem 7ad,AR AR AR AR AR AR AR AR AR,أنا تعبان نفسيا ومش عايز أكلم حد,Negative,Franco Only,pdf_manual_transcription_b910a953
+52,Fatimah Ahmed,el concert kan amazing bgd,AR EN AR EN AR,الحفلة كانت رائعة جدا,Positive,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+53,Fatimah Ahmed,انا مش مصدقة ان el result طلعت كده,AR AR AR AR AR EN AR AR,أنا مش مصدقة إن النتيجة طلعت كده,Positive,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+54,Fatimah Ahmed,kont mestanya el episode دي mn zaman,AR AR AR EN AR AR AR,كنت مستنية الحلقة دي من زمان,Neutral,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+55,Fatimah Ahmed,النهاردة كان يوم طويل جدا,AR AR AR AR AR,النهاردة كان يوم طويل جدا,Neutral,Arabic Only,pdf_manual_transcription_b910a953
+56,Fatimah Ahmed,I really enjoyed el day النهاردة,EN EN EN AR EN AR,استمتعت جدا باليوم النهاردة,Positive,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+57,Fatimah Ahmed,el lecture kan boring awy,AR EN AR EN AR,المحاضرة كانت مملة أوي,Negative,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+58,Fatimah Ahmed,مش عارفة ليه the weather is so weird,AR AR AR EN EN EN EN EN,مش عارفة ليه الطقس غريب جدا,Neutral,Mixed (AR+EN),pdf_manual_transcription_b910a953
+59,Fatimah Ahmed,ana 3ayza aroo7 el beach bokra,AR AR AR AR EN AR,أنا عايزة أروح الشاطئ بكرة,Neutral,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+60,Fatimah Ahmed,This place is beautiful بجد,EN EN EN EN AR,المكان ده جميل بجد,Positive,Mixed (AR+EN),pdf_manual_transcription_b910a953
+61,Fatimah Ahmed,el project محتاج شغل kteer,AR EN AR AR AR,المشروع محتاج شغل كتير,Neutral,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+62,Fatimah Ahmed,كان نفسي احضر بس I was busy,AR AR AR AR EN EN EN,كان نفسي أحضر بس كنت مشغولة,Neutral,Mixed (AR+EN),pdf_manual_transcription_b910a953
+63,Fatimah Ahmed,ana mesh fahma el question خالص,AR AR AR AR EN AR,أنا مش فاهمة السؤال خالص,Negative,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+64,Fatimah Ahmed,The food was delicious جدا,EN EN EN EN AR,الأكل كان لذيذ جدا,Positive,Mixed (AR+EN),pdf_manual_transcription_b910a953
+65,Fatimah Ahmed,el result mesh zay ma kont expected,AR EN AR AR AR AR EN,النتيجة مش زي ما كنت متوقعة,Negative,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+66,Fatimah Ahmed,مبسوطة جداً بالنتيجة الحمد لله,AR AR AR AR,مبسوطة جدا بالنتيجة الحمد لله,Positive,Arabic Only,pdf_manual_transcription_b910a953
+67,Fatimah Ahmed,ana kont mestanya el result mn zaman,AR AR AR AR AR EN AR AR,أنا كنت مستنية النتيجة من زمان,Neutral,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+68,Fatimah Ahmed,el weather النهاردة kan beautiful,AR EN AR AR EN,الجو النهاردة كان جميل,Positive,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+69,Fatimah Ahmed,I can't believe اننا خلصنا el project,EN EN EN AR AR AR AR EN,مش مصدقة إننا خلصنا المشروع,Positive,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+70,Fatimah Ahmed,الامتحان كان difficult awy,AR AR AR EN AR,الامتحان كان صعب أوي,Negative,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+71,Fatimah Ahmed,ana mesh 3arfa a5od decision,AR AR AR AR AR EN,أنا مش عارفة أخد قرار,Neutral,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+72,Fatimah Ahmed,The movie كان boring بصراحة,EN EN AR EN AR,الفيلم كان ممل بصراحة,Negative,Mixed (AR+EN),pdf_manual_transcription_b910a953
+73,Fatimah Ahmed,el food kan tasty gedan,AR EN AR EN AR,الأكل كان لذيذ جدا,Positive,Mixed (Franco+EN),pdf_manual_transcription_b910a953
+74,Fatimah Ahmed,مش عارفة why everyone is angry,AR AR AR EN EN EN,مش عارفة ليه كل الناس متضايقة,Neutral,Mixed (AR+EN),pdf_manual_transcription_b910a953
+75,Fatimah Ahmed,ana far7ana en el interview 3ada كويس,AR AR AR AR EN AR AR AR,أنا فرحانة إن المقابلة عدت كويس,Positive,Mixed (AR+EN+Franco),pdf_manual_transcription_b910a953
+76,Marina Ashraf,begad gmila w tohfa awy,AR AR AR AR AR ,بجد جميلة و تحفة اوي ,Positive,Franco Only,takeout_xlsx_20261210
+77,Marina Ashraf,La la la I need to study more for part 2 ba2a,AR AR AR EN EN EN EN EN EN EN OTHER AR,لا لا لا I need to study more for part 2 بقى ,Neutral,Mixed (Franco+EN),takeout_xlsx_20261210
+78,        Marina Ashraf,happy birthday ya gamela,EN EN AR AR ,happy birthday يا جميلة,Positive,Mixed (Franco+EN),takeout_xlsx_20261210
+79,Marina Ashraf,ana msh ready for exams,AR AR EN EN EN,انا مش ready for exams,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+80,Marina Ashraf,تمام haneshof el 7ewar da,AR AR AR AR AR ,تمام هنشوف الحوار ده,Neutral,Mixed(AR+Franco),takeout_xlsx_20261210
+81,Marina Ashraf,5alas begad ana ta3bt,AR AR AR AR ,خلاص بجد انا تعبت,Negative,Franco Only,takeout_xlsx_20261210
+82,Marina Ashraf,7abbeen ne3mel el presentation 3an eh,AR AR AR EN AR AR,حابين نعمل ال presentation عن ايه,Neutral,Mixed (Franco+EN),takeout_xlsx_20261210
+83,Marina Ashraf,This is not good for me انا msh mowafe2a,EN EN EN EN EN EN AR AR AR,This is not good for me أنا مش موافقة,Negative,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+84,Marina Ashraf,أنا مش فاهمة what is going on دلوقتي,AR AR AR EN EN EN EN AR,أنا مش فاهمة what is going on دلوقتي,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+85,Marina Ashraf,مش عارفة leh el meeting اتلغت suddenly,AR AR AR AR EN AR EN,مش عارفة ليه ال meeting اتلغت suddenly,Negative,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+86,Marina Ashraf,I think اننا لازم نراجع el report 3ashan ال deadline قرب,EN EN AR AR AR AR EN AR AR EN AR,I think إننا لازم نراجع ال report عشان ال deadline قرب,Neutral,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+87,Marina Ashraf,يا شباب pay attention please hanebda2 el project emta?,AR AR EN EN EN AR AR EN AR OTHER,يا شباب pay attention please هنبدأ في ال project إمتى؟,Neutral,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+88,Marina Ashraf,مفيش مشكلة take your time ,AR AR EN EN EN ,مفيش مشكلة take your time ,Neutral,Mixed (AR+EN),takeout_xlsx_20261210
+89,Marina Ashraf,طيب ya shabab ana out,AR AR AR AR EN,طيب يا شباب انا out,Neutral,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+90,Marina Ashraf,الحمدلله up to level four a5eran ,AR EN EN EN EN AR,الحمدلله up to level four اخيرا,Positive,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+91,Marina Ashraf,el shabaka w7sha awi el naharda besabab el gaw,AR AR AR AR AR AR AR AR AR,الشبكة وحشة اوي النهاردة بسبب الجو ,Negative,Franco Only,takeout_xlsx_20261210
+92,Marina Ashraf,hanrou7 el gam3a bokra ?,AR AR AR AR OTHER,هنروح الجامعة بكرة ؟,Neutral,Franco Only,takeout_xlsx_20261210
+93,Marina Ashraf,هلبس ال dress da fel far7 bokra,AR AR EN AR AR AR AR,هلبس ال dress دا في الفرح بكرة,Neutral,Mixed (AR+EN+Franco),takeout_xlsx_20261210
+94,Marina Ashraf,ba2aly yomein mesh 3aref anam so tired,AR AR AR AR AR EN EN,بقالي يومين مش عارف أنام so tired,Negative,Mixed (Franco+EN),takeout_xlsx_20261210
+95,Marina Ashraf,الشغل ضغط عليا أوي وحاسس إني burnout,AR AR AR AR AR AR EN,الشغل ضغط عليا أوي وحاسس إني burnout,Negative,Mixed (AR+EN),takeout_xlsx_20261210
+96,Marina Ashraf,ana ta3ban nafseyan w mesh 3ayez akalem 7ad,AR AR AR AR AR AR AR AR,أنا تعبان نفسيا و مش عايز أكلم حد,Negative,Franco Only,takeout_xlsx_20261210
+97,Marina Ashraf,el exam kan sahl w ana mabsoot,AR EN AR AR AR AR AR,ال exam كان سهل و أنا مبسوط,Positive,Mixed (Franco+EN),takeout_xlsx_20261210
+98,Marina Ashraf,الدكتور أجل الامتحان أسبوع,AR AR AR AR ,الدكتور أجل الامتحان أسبوع,Neutral,Arabic Only,takeout_xlsx_20261210
+99,Marina Ashraf,ya shabab 7ad 3aref el nateega emta?,AR AR AR AR AR AR AR,يا شباب حد عارف ال نتيجة إمتى؟,Neutral,Franco Only,takeout_xlsx_20261210
+100,Marina Ashraf,هنخرج فين ال weekend da ؟,AR AR AR EN AR,هنخرج فين ال weekend da ؟,Neutral,Mixed (AR+Franco),takeout_xlsx_20261210

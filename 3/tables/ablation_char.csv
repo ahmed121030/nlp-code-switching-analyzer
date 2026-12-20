@@ -1,0 +1,13 @@
+task,model,eval_set,macro_f1,ci95
+LID,lid_raw,test_silver,0.9989,
+LID,lid_raw,gold_team,0.5823,"(0.496, 0.662)"
+LID,lid_raw,gold20_eg,0.6158,"(0.568, 0.667)"
+LID,lid_raw,zeroshot_hineng,0.598,
+LID,lid_char,test_silver,0.9997,
+LID,lid_char,gold_team,0.6381,"(0.555, 0.714)"
+LID,lid_char,gold20_eg,0.6333,"(0.598, 0.667)"
+LID,lid_char,zeroshot_hineng,0.6596,
+Sentiment,sent_raw,test,0.6715,
+Sentiment,sent_raw,gold_team,0.4693,"(0.399, 0.544)"
+Sentiment,sent_char,test,0.6274,
+Sentiment,sent_char,gold_team,0.4179,"(0.355, 0.476)"

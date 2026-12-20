@@ -1,0 +1,627 @@
+{
+  "mtl_norm_main": {
+    "backbone": "local_bigru_char",
+    "use_norm": true,
+    "task_mode": "mtl",
+    "use_char": true,
+    "cfg": {
+      "lr": 0.004,
+      "bs": 128,
+      "w_sent": 1.0,
+      "w_lid": 1.0,
+      "dropout": 0.15,
+      "wd": 0.01,
+      "epochs": 5,
+      "patience": 2,
+      "weighted_lid": false,
+      "weighted_sent": true,
+      "use_char": true
+    },
+    "params": 2109071,
+    "train_secs": 107.7,
+    "best_epoch": 5,
+    "best_val_combined": 0.7358,
+    "eval": {
+      "lid": {
+        "test_silver": {
+          "macro_f1_3cls": 0.9886822531482885,
+          "macro_f1_present": 0.9886822531482885,
+          "micro_f1": 0.9931316241340518,
+          "n_tokens": 16889,
+          "F1_AR": 0.9958786936236392,
+          "sup_AR": 12811,
+          "F1_EN": 0.9829692706405035,
+          "sup_EN": 2737,
+          "F1_OTHER": 0.9871987951807228,
+          "sup_OTHER": 1341,
+          "switch_boundary_acc": 0.9906,
+          "n_boundary_tokens": 4584,
+          "franco_recall": 1.0,
+          "n_franco_tokens": 5,
+          "by_script_acc": {
+            "Arabic Only": 0.9987,
+            "English Only": 1.0,
+            "Mixed (AR+EN)": 0.9922,
+            "Mixed (AR+EN+Franco)": 1.0,
+            "Mixed (AR+Franco)": 1.0
+          }
+        },
+        "gold_team": {
+          "macro_f1_3cls": 0.8516751182141155,
+          "macro_f1_present": 0.8516751182141155,
+          "micro_f1": 0.9736842105263158,
+          "n_tokens": 646,
+          "F1_AR": 0.9910714285714286,
+          "sup_AR": 446,
+          "F1_EN": 0.9693593314763231,
+          "sup_EN": 174,
+          "F1_OTHER": 0.5945945945945946,
+          "sup_OTHER": 26,
+          "switch_boundary_acc": 1.0,
+          "n_boundary_tokens": 277,
+          "franco_recall": 0.9918,
+          "n_franco_tokens": 245,
+          "by_script_acc": {
+            "Arabic Only": 1.0,
+            "Franco Only": 0.9655,
+            "Mixed (AR+EN)": 0.9452,
+            "Mixed (AR+EN+Franco)": 0.9932,
+            "Mixed (AR+Franco)": 1.0,
+            "Mixed (Franco+EN)": 0.9899
+          },
+          "ci95_3cls": [
+            0.7631,
+            0.9218
+          ]
+        },
+        "gold20_eg": {
+          "macro_f1_3cls": 0.6270526493990181,
+          "macro_f1_present": 0.9405789740985271,
+          "micro_f1": 0.9553571428571429,
+          "n_tokens": 112,
+          "F1_AR": 0.9720670391061452,
+          "sup_AR": 88,
+          "F1_EN": 0.9090909090909091,
+          "sup_EN": 24,
+          "F1_OTHER": 0.0,
+          "sup_OTHER": 0,
+          "switch_boundary_acc": 0.9286,
+          "n_boundary_tokens": 56,
+          "franco_recall": 1.0,
+          "n_franco_tokens": 7,
+          "by_script_acc": {
+            "Arabic Only": 0.9615,
+            "Mixed (AR+EN)": 1.0,
+            "Mixed (Franco+EN)": 0.6923
+          },
+          "ci95_3cls": [
+            0.5731,
+            0.6667
+          ]
+        }
+      },
+      "sent": {
+        "test": {
+          "macro_f1": 0.37828702578044987,
+          "acc": 0.37694704049844235,
+          "n": 321,
+          "F1_Negative": 0.4128113879003559,
+          "F1_Neutral": 0.25,
+          "F1_Positive": 0.4720496894409938
+        },
+        "gold_team": {
+          "macro_f1": 0.36949891067538126,
+          "acc": 0.43434343434343436,
+          "n": 99,
+          "F1_Negative": 0.43137254901960786,
+          "F1_Neutral": 0.08888888888888889,
+          "F1_Positive": 0.5882352941176471,
+          "ci95": [
+            0.2862,
+            0.4518
+          ]
+        }
+      }
+    }
+  },
+  "mtl_raw_ablation": {
+    "backbone": "local_bigru_char",
+    "use_norm": false,
+    "task_mode": "mtl",
+    "use_char": true,
+    "cfg": {
+      "lr": 0.004,
+      "bs": 128,
+      "w_sent": 1.0,
+      "w_lid": 1.0,
+      "dropout": 0.15,
+      "wd": 0.01,
+      "epochs": 5,
+      "patience": 2,
+      "weighted_lid": false,
+      "weighted_sent": true,
+      "use_char": true
+    },
+    "params": 2109071,
+    "train_secs": 106.38,
+    "best_epoch": 5,
+    "best_val_combined": 0.7387,
+    "eval": {
+      "lid": {
+        "test_silver": {
+          "macro_f1_3cls": 0.988419814835579,
+          "macro_f1_present": 0.988419814835579,
+          "micro_f1": 0.993013203860501,
+          "n_tokens": 16889,
+          "F1_AR": 0.9956844601687337,
+          "sup_AR": 12811,
+          "F1_EN": 0.9839037927844588,
+          "sup_EN": 2737,
+          "F1_OTHER": 0.9856711915535445,
+          "sup_OTHER": 1341,
+          "switch_boundary_acc": 0.9906,
+          "n_boundary_tokens": 4584,
+          "franco_recall": 0.4,
+          "n_franco_tokens": 5,
+          "by_script_acc": {
+            "Arabic Only": 0.9987,
+            "English Only": 1.0,
+            "Mixed (AR+EN)": 0.9923,
+            "Mixed (AR+EN+Franco)": 0.9286,
+            "Mixed (AR+Franco)": 0.9091
+          }
+        },
+        "gold_team": {
+          "macro_f1_3cls": 0.5911911056730255,
+          "macro_f1_present": 0.5911911056730255,
+          "micro_f1": 0.5975232198142415,
+          "n_tokens": 646,
+          "F1_AR": 0.6175115207373272,
+          "sup_AR": 446,
+          "F1_EN": 0.5771144278606966,
+          "sup_EN": 174,
+          "F1_OTHER": 0.5789473684210527,
+          "sup_OTHER": 26,
+          "switch_boundary_acc": 0.6715,
+          "n_boundary_tokens": 277,
+          "franco_recall": 0.0,
+          "n_franco_tokens": 245,
+          "by_script_acc": {
+            "Arabic Only": 1.0,
+            "Franco Only": 0.0172,
+            "Mixed (AR+EN)": 0.9452,
+            "Mixed (AR+EN+Franco)": 0.6122,
+            "Mixed (AR+Franco)": 0.2,
+            "Mixed (Franco+EN)": 0.3467
+          },
+          "ci95_3cls": [
+            0.4999,
+            0.676
+          ]
+        },
+        "gold20_eg": {
+          "macro_f1_3cls": 0.6104357181280258,
+          "macro_f1_present": 0.9156535771920387,
+          "micro_f1": 0.9375,
+          "n_tokens": 112,
+          "F1_AR": 0.9585798816568047,
+          "sup_AR": 88,
+          "F1_EN": 0.8727272727272727,
+          "sup_EN": 24,
+          "F1_OTHER": 0.0,
+          "sup_OTHER": 0,
+          "switch_boundary_acc": 0.9107,
+          "n_boundary_tokens": 56,
+          "franco_recall": 0.0,
+          "n_franco_tokens": 7,
+          "by_script_acc": {
+            "Arabic Only": 1.0,
+            "Mixed (AR+EN)": 1.0,
+            "Mixed (Franco+EN)": 0.4615
+          },
+          "ci95_3cls": [
+            0.5578,
+            0.6667
+          ]
+        }
+      },
+      "sent": {
+        "test": {
+          "macro_f1": 0.4062711867038729,
+          "acc": 0.4174454828660436,
+          "n": 321,
+          "F1_Negative": 0.4786885245901639,
+          "F1_Neutral": 0.2826086956521739,
+          "F1_Positive": 0.45751633986928103
+        },
+        "gold_team": {
+          "macro_f1": 0.17982367588666803,
+          "acc": 0.32323232323232326,
+          "n": 99,
+          "F1_Negative": 0.0,
+          "F1_Neutral": 0.05128205128205128,
+          "F1_Positive": 0.4881889763779528,
+          "ci95": [
+            0.135,
+            0.2335
+          ]
+        }
+      }
+    }
+  },
+  "mtl_norm_nochar": {
+    "backbone": "local_bigru_char",
+    "use_norm": true,
+    "task_mode": "mtl",
+    "use_char": false,
+    "cfg": {
+      "lr": 0.004,
+      "bs": 128,
+      "w_sent": 1.0,
+      "w_lid": 1.0,
+      "dropout": 0.15,
+      "wd": 0.01,
+      "epochs": 5,
+      "patience": 2,
+      "weighted_lid": false,
+      "weighted_sent": true,
+      "use_char": false
+    },
+    "params": 2059975,
+    "train_secs": 80.99,
+    "best_epoch": 4,
+    "best_val_combined": 0.72,
+    "eval": {
+      "lid": {
+        "test_silver": {
+          "macro_f1_3cls": 0.9401474574113665,
+          "macro_f1_present": 0.9401474574113665,
+          "micro_f1": 0.9590857954881876,
+          "n_tokens": 16889,
+          "F1_AR": 0.9744654668512537,
+          "sup_AR": 12811,
+          "F1_EN": 0.8756798756798757,
+          "sup_EN": 2737,
+          "F1_OTHER": 0.9702970297029703,
+          "sup_OTHER": 1341,
+          "switch_boundary_acc": 0.9014,
+          "n_boundary_tokens": 4584,
+          "franco_recall": 0.6,
+          "n_franco_tokens": 5,
+          "by_script_acc": {
+            "Arabic Only": 0.9949,
+            "English Only": 1.0,
+            "Mixed (AR+EN)": 0.9535,
+            "Mixed (AR+EN+Franco)": 0.8214,
+            "Mixed (AR+Franco)": 1.0
+          }
+        },
+        "gold_team": {
+          "macro_f1_3cls": 0.6593499464559636,
+          "macro_f1_present": 0.6593499464559636,
+          "micro_f1": 0.8653250773993808,
+          "n_tokens": 646,
+          "F1_AR": 0.9090909090909091,
+          "sup_AR": 446,
+          "F1_EN": 0.8022922636103151,
+          "sup_EN": 174,
+          "F1_OTHER": 0.26666666666666666,
+          "sup_OTHER": 26,
+          "switch_boundary_acc": 0.8375,
+          "n_boundary_tokens": 277,
+          "franco_recall": 0.9184,
+          "n_franco_tokens": 245,
+          "by_script_acc": {
+            "Arabic Only": 1.0,
+            "Franco Only": 0.8448,
+            "Mixed (AR+EN)": 0.8447,
+            "Mixed (AR+EN+Franco)": 0.9184,
+            "Mixed (AR+Franco)": 0.8,
+            "Mixed (Franco+EN)": 0.8442
+          },
+          "ci95_3cls": [
+            0.584,
+            0.7334
+          ]
+        },
+        "gold20_eg": {
+          "macro_f1_3cls": 0.44158866148394943,
+          "macro_f1_present": 0.6623829922259241,
+          "micro_f1": 0.8303571428571429,
+          "n_tokens": 112,
+          "F1_AR": 0.900523560209424,
+          "sup_AR": 88,
+          "F1_EN": 0.42424242424242425,
+          "sup_EN": 24,
+          "F1_OTHER": 0.0,
+          "sup_OTHER": 0,
+          "switch_boundary_acc": 0.6964,
+          "n_boundary_tokens": 56,
+          "franco_recall": 1.0,
+          "n_franco_tokens": 7,
+          "by_script_acc": {
+            "Arabic Only": 0.9615,
+            "Mixed (AR+EN)": 0.8356,
+            "Mixed (Franco+EN)": 0.5385
+          },
+          "ci95_3cls": [
+            0.3594,
+            0.5128
+          ]
+        }
+      },
+      "sent": {
+        "test": {
+          "macro_f1": 0.4198685147607426,
+          "acc": 0.42990654205607476,
+          "n": 321,
+          "F1_Negative": 0.49146757679180886,
+          "F1_Neutral": 0.30851063829787234,
+          "F1_Positive": 0.45962732919254656
+        },
+        "gold_team": {
+          "macro_f1": 0.432468497685889,
+          "acc": 0.4444444444444444,
+          "n": 99,
+          "F1_Negative": 0.4057971014492754,
+          "F1_Neutral": 0.34615384615384615,
+          "F1_Positive": 0.5454545454545454,
+          "ci95": [
+            0.3336,
+            0.5277
+          ]
+        }
+      }
+    }
+  },
+  "sep_lid_norm": {
+    "backbone": "local_bigru_char",
+    "use_norm": true,
+    "task_mode": "lid_only",
+    "use_char": true,
+    "cfg": {
+      "lr": 0.004,
+      "bs": 128,
+      "w_sent": 0.0,
+      "w_lid": 1.0,
+      "dropout": 0.15,
+      "wd": 0.01,
+      "epochs": 5,
+      "patience": 2,
+      "weighted_lid": false,
+      "weighted_sent": true,
+      "use_char": true
+    },
+    "params": 2109071,
+    "train_secs": 84.83,
+    "best_epoch": 3,
+    "best_val_combined": 0.9992,
+    "eval": {
+      "lid": {
+        "test_silver": {
+          "macro_f1_3cls": 0.9906950269791951,
+          "macro_f1_present": 0.9906950269791951,
+          "micro_f1": 0.9939013559121321,
+          "n_tokens": 16889,
+          "F1_AR": 0.9961122774278828,
+          "sup_AR": 12811,
+          "F1_EN": 0.9846096792137956,
+          "sup_EN": 2737,
+          "F1_OTHER": 0.9913631242959069,
+          "sup_OTHER": 1341,
+          "switch_boundary_acc": 0.9908,
+          "n_boundary_tokens": 4584,
+          "franco_recall": 1.0,
+          "n_franco_tokens": 5,
+          "by_script_acc": {
+            "Arabic Only": 0.9987,
+            "English Only": 1.0,
+            "Mixed (AR+EN)": 0.9931,
+            "Mixed (AR+EN+Franco)": 1.0,
+            "Mixed (AR+Franco)": 1.0
+          }
+        },
+        "gold_team": {
+          "macro_f1_3cls": 0.8643723499314883,
+          "macro_f1_present": 0.8643723499314883,
+          "micro_f1": 0.9752321981424149,
+          "n_tokens": 646,
+          "F1_AR": 0.9921787709497206,
+          "sup_AR": 446,
+          "F1_EN": 0.9693593314763231,
+          "sup_EN": 174,
+          "F1_OTHER": 0.631578947368421,
+          "sup_OTHER": 26,
+          "switch_boundary_acc": 1.0,
+          "n_boundary_tokens": 277,
+          "franco_recall": 0.9918,
+          "n_franco_tokens": 245,
+          "by_script_acc": {
+            "Arabic Only": 1.0,
+            "Franco Only": 0.9655,
+            "Mixed (AR+EN)": 0.9498,
+            "Mixed (AR+EN+Franco)": 0.9932,
+            "Mixed (AR+Franco)": 1.0,
+            "Mixed (Franco+EN)": 0.9899
+          },
+          "ci95_3cls": [
+            0.7796,
+            0.9386
+          ]
+        },
+        "gold20_eg": {
+          "macro_f1_3cls": 0.6289562289562289,
+          "macro_f1_present": 0.9434343434343434,
+          "micro_f1": 0.9642857142857143,
+          "n_tokens": 112,
+          "F1_AR": 0.9777777777777777,
+          "sup_AR": 88,
+          "F1_EN": 0.9090909090909091,
+          "sup_EN": 24,
+          "F1_OTHER": 0.0,
+          "sup_OTHER": 0,
+          "switch_boundary_acc": 0.9286,
+          "n_boundary_tokens": 56,
+          "franco_recall": 1.0,
+          "n_franco_tokens": 7,
+          "by_script_acc": {
+            "Arabic Only": 1.0,
+            "Mixed (AR+EN)": 1.0,
+            "Mixed (Franco+EN)": 0.6923
+          },
+          "ci95_3cls": [
+            0.575,
+            0.6667
+          ]
+        }
+      },
+      "sent": {
+        "test": {
+          "macro_f1": 0.2337828492392808,
+          "acc": 0.5109034267912772,
+          "n": 321,
+          "F1_Negative": 0.6763485477178424,
+          "F1_Neutral": 0.0,
+          "F1_Positive": 0.025
+        },
+        "gold_team": {
+          "macro_f1": 0.2320079276601016,
+          "acc": 0.3333333333333333,
+          "n": 99,
+          "F1_Negative": 0.21739130434782608,
+          "F1_Neutral": 0.0,
+          "F1_Positive": 0.47863247863247865,
+          "ci95": [
+            0.1642,
+            0.2937
+          ]
+        }
+      }
+    }
+  },
+  "sep_sent_norm": {
+    "backbone": "local_bigru_char",
+    "use_norm": true,
+    "task_mode": "sent_only",
+    "use_char": true,
+    "cfg": {
+      "lr": 0.004,
+      "bs": 128,
+      "w_sent": 1.0,
+      "w_lid": 0.0,
+      "dropout": 0.15,
+      "wd": 0.01,
+      "epochs": 5,
+      "patience": 2,
+      "weighted_lid": false,
+      "weighted_sent": true,
+      "use_char": true
+    },
+    "params": 2109071,
+    "train_secs": 15.83,
+    "best_epoch": 4,
+    "best_val_combined": 0.4703,
+    "eval": {
+      "lid": {
+        "test_silver": {
+          "macro_f1_3cls": 0.28686115505234366,
+          "macro_f1_present": 0.28686115505234366,
+          "micro_f1": 0.3619515661081177,
+          "n_tokens": 16889,
+          "F1_AR": 0.4938980617372577,
+          "sup_AR": 12811,
+          "F1_EN": 0.27548483341621083,
+          "sup_EN": 2737,
+          "F1_OTHER": 0.09120057000356252,
+          "sup_OTHER": 1341,
+          "switch_boundary_acc": 0.3835,
+          "n_boundary_tokens": 4584,
+          "franco_recall": 0.4,
+          "n_franco_tokens": 5,
+          "by_script_acc": {
+            "Arabic Only": 0.3419,
+            "English Only": 0.4783,
+            "Mixed (AR+EN)": 0.3648,
+            "Mixed (AR+EN+Franco)": 0.3571,
+            "Mixed (AR+Franco)": 0.6364
+          }
+        },
+        "gold_team": {
+          "macro_f1_3cls": 0.26073927854200507,
+          "macro_f1_present": 0.26073927854200507,
+          "micro_f1": 0.30959752321981426,
+          "n_tokens": 646,
+          "F1_AR": 0.39080459770114945,
+          "sup_AR": 446,
+          "F1_EN": 0.3076923076923077,
+          "sup_EN": 174,
+          "F1_OTHER": 0.08372093023255814,
+          "sup_OTHER": 26,
+          "switch_boundary_acc": 0.3249,
+          "n_boundary_tokens": 277,
+          "franco_recall": 0.3102,
+          "n_franco_tokens": 245,
+          "by_script_acc": {
+            "Arabic Only": 0.0,
+            "Franco Only": 0.2241,
+            "Mixed (AR+EN)": 0.2922,
+            "Mixed (AR+EN+Franco)": 0.3265,
+            "Mixed (AR+Franco)": 1.0,
+            "Mixed (Franco+EN)": 0.3518
+          },
+          "ci95_3cls": [
+            0.2271,
+            0.2952
+          ]
+        },
+        "gold20_eg": {
+          "macro_f1_3cls": 0.2157318287421175,
+          "macro_f1_present": 0.32359774311317624,
+          "micro_f1": 0.3125,
+          "n_tokens": 112,
+          "F1_AR": 0.4732824427480916,
+          "sup_AR": 88,
+          "F1_EN": 0.17391304347826086,
+          "sup_EN": 24,
+          "F1_OTHER": 0.0,
+          "sup_OTHER": 0,
+          "switch_boundary_acc": 0.3393,
+          "n_boundary_tokens": 56,
+          "franco_recall": 0.4286,
+          "n_franco_tokens": 7,
+          "by_script_acc": {
+            "Arabic Only": 0.2692,
+            "Mixed (AR+EN)": 0.3014,
+            "Mixed (Franco+EN)": 0.4615
+          },
+          "ci95_3cls": [
+            0.1429,
+            0.2775
+          ]
+        }
+      },
+      "sent": {
+        "test": {
+          "macro_f1": 0.4277072752427807,
+          "acc": 0.45794392523364486,
+          "n": 321,
+          "F1_Negative": 0.5493827160493827,
+          "F1_Neutral": 0.3391812865497076,
+          "F1_Positive": 0.3945578231292517
+        },
+        "gold_team": {
+          "macro_f1": 0.49187441504296775,
+          "acc": 0.494949494949495,
+          "n": 99,
+          "F1_Negative": 0.42857142857142855,
+          "F1_Neutral": 0.4383561643835616,
+          "F1_Positive": 0.6086956521739131,
+          "ci95": [
+            0.3893,
+            0.5771
+          ]
+        }
+      }
+    }
+  }
+}

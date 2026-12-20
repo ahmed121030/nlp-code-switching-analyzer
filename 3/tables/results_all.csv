@@ -1,0 +1,38 @@
+task,run,eval_set,eval_input,macro_f1,acc,F1_AR,F1_EN,F1_OTHER,ci95,F1_NON_EN,macro_f1_present_classes,F1_Negative,F1_Neutral,F1_Positive
+LID,lid_raw,test_silver,raw,0.9989,0.9995,0.9998,0.9989,0.9981,,,0.9989,,,
+LID,lid_raw,gold_team,raw,0.5823,0.6022,0.6175,0.5908,0.5385,"[0.496, 0.662]",,0.5823,,,
+LID,lid_raw,gold20_eg,raw,0.6158,0.9375,0.9586,0.8889,0.0,"[0.568, 0.667]",,0.9238,,,
+LID,lid_raw,test_silver,norm,0.999,0.9995,0.9998,0.9987,0.9985,,,0.999,,,
+LID,lid_raw,gold_team,norm,0.889,0.9783,0.9922,0.9748,0.7,"[0.805, 0.955]",,0.889,,,
+LID,lid_raw,gold20_eg,norm,0.629,0.9643,0.9778,0.9091,0.0,"[0.577, 0.667]",,0.9435,,,
+LID,lid_raw,zeroshot_hineng,raw,0.598,0.703,,0.7892,0.7735,,0.2312,0.598,,,
+LID,lid_norm,test_silver,raw,0.9994,0.9997,0.9998,0.9998,0.9985,,,0.9994,,,
+LID,lid_norm,gold_team,raw,0.5708,0.6022,0.6175,0.5949,0.5,"[0.486, 0.647]",,0.5708,,,
+LID,lid_norm,gold20_eg,raw,0.6272,0.9375,0.9586,0.9231,0.0,"[0.587, 0.667]",,0.9408,,,
+LID,lid_norm,test_silver,norm,0.9998,0.9998,0.9999,0.9995,1.0,,,0.9998,,,
+LID,lid_norm,gold_team,norm,0.889,0.9783,0.9922,0.9748,0.7,"[0.805, 0.955]",,0.889,,,
+LID,lid_norm,gold20_eg,norm,0.629,0.9643,0.9778,0.9091,0.0,"[0.577, 0.667]",,0.9435,,,
+LID,lid_norm,zeroshot_hineng,raw,0.6201,0.7137,,0.7945,0.7854,,0.2804,0.6201,,,
+LID,lid_char,test_silver,raw,0.9997,0.9998,0.9999,0.9996,0.9996,,,0.9997,,,
+LID,lid_char,gold_team,raw,0.6381,0.6269,0.6517,0.5959,0.6667,"[0.555, 0.714]",,0.6381,,,
+LID,lid_char,gold20_eg,raw,0.6333,0.9643,0.9767,0.9231,0.0,"[0.598, 0.667]",,0.9499,,,
+LID,lid_char,test_silver,norm,0.9997,0.9998,0.9998,0.9993,1.0,,,0.9997,,,
+LID,lid_char,gold_team,norm,0.8649,0.9752,0.9911,0.9721,0.6316,"[0.774, 0.939]",,0.8649,,,
+LID,lid_char,gold20_eg,norm,0.629,0.9643,0.9778,0.9091,0.0,"[0.577, 0.667]",,0.9435,,,
+LID,lid_char,zeroshot_hineng,raw,0.6596,0.7315,,0.8053,0.7454,,0.4282,0.6596,,,
+Sentiment,sent_raw,test,raw,0.6715,0.6885,,,,,,,0.7476,0.5509,0.716
+Sentiment,sent_raw,gold_team,raw,0.4693,0.5455,,,,"[0.399, 0.544]",,,0.5918,0.0541,0.7619
+Sentiment,sent_raw,test,norm,0.6785,0.6947,,,,,,,0.7492,0.5455,0.7407
+Sentiment,sent_raw,gold_team,norm,0.5121,0.5758,,,,"[0.428, 0.595]",,,0.6098,0.1429,0.7838
+Sentiment,sent_norm,test,raw,0.6525,0.6885,,,,,,,0.7748,0.5241,0.6585
+Sentiment,sent_norm,gold_team,raw,0.5015,0.5556,,,,"[0.408, 0.590]",,,0.617,0.2,0.6875
+Sentiment,sent_norm,test,norm,0.6773,0.7103,,,,,,,0.7857,0.5634,0.6829
+Sentiment,sent_norm,gold_team,norm,0.5627,0.6162,,,,"[0.479, 0.650]",,,0.6667,0.2326,0.7887
+Sentiment,sent_char,test,raw,0.6274,0.6636,,,,,,,0.744,0.4755,0.6626
+Sentiment,sent_char,gold_team,raw,0.4179,0.5051,,,,"[0.355, 0.476]",,,0.5567,0.0,0.697
+Sentiment,sent_char,test,norm,0.6424,0.676,,,,,,,0.7493,0.4861,0.6918
+Sentiment,sent_char,gold_team,norm,0.4847,0.5455,,,,"[0.402, 0.566]",,,0.561,0.1463,0.7467
+Sentiment,sent_full3_raw,test,raw,0.5904,0.7261,,,,,,,0.5291,0.8153,0.4268
+Sentiment,sent_full3_raw,test,norm,0.5912,0.7241,,,,,,,0.5285,0.813,0.4321
+Sentiment,sent_full3_raw,gold_team,raw,0.6058,0.6263,,,,"[0.500, 0.696]",,,0.4091,0.6535,0.7547
+Sentiment,sent_full3_raw,gold_team,norm,0.7213,0.7273,,,,"[0.626, 0.799]",,,0.5714,0.7111,0.8814
